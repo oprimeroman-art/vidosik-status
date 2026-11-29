@@ -95,7 +95,7 @@
     "no_extra_shorts_without_demand": true,
     "last_completed_arc": "Tenebris Somnia",
     "research_limitations": "Нет полных временных рядов 7/30 дней и исчерпывающего аудита конкуренции. Финал Tenebris отдельно не проверен.",
-    "production_check": "29.11: CH13part5 подтверждена публично;финал6 на29.11 09:00 и новая Leviathan:Rhino part1 Деревня на пути на30.11 09:00. Реальные MP4,readback и SHA256 совпали. Новый выпуск138с,12реплик,check_episode.py PASS,run46214457369. Запас2/2 ближайших будущих утр. Прямой Metricool.",
+    "production_check": "29.11: свежая повторная проверка прямого Metricool и всех состояний/реестров. ФиналCH13 на29.11 09:00 и Leviathanpart1 на30.11 09:00 подтверждены PENDING с реальными MP4;оба SHA256 совпали. Запас2/2. Неизвестных отправок и незавершённых мастеров нет;повторная отправка не выполнялась.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -149,5 +149,5 @@
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-11-29T05:14:06.222746+03:00"
+  "production_updated_at": "2026-11-29T07:00:41.273210+03:00"
 }
