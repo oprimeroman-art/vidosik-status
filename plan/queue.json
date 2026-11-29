@@ -6,9 +6,9 @@
   "current": {
     "game": "CH13: Rest Stop",
     "status": "published",
-    "published_parts": 4,
-    "summary": "Часть4 опубликована;часть5 назначена на28.11 09:00,финал6 на29.11 09:00 МСК. Оба MP4 подтверждены прямым Metricool и SHA256.",
-    "public_url": "https://www.youtube.com/shorts/3-YOU3mPsBs"
+    "published_parts": 5,
+    "summary": "Часть5 опубликована28.11;финал6 назначен на29.11 09:00 МСК. НачалоLeviathan:Rhino назначено на30.11 09:00. Оба MP4 подтверждены прямым Metricool и SHA256.",
+    "public_url": "https://www.youtube.com/shorts/jD1glIwBt6I"
   },
   "next": {
     "game": "Leviathan: Rhino",
@@ -30,7 +30,9 @@
         "text": "The Outer Middle Show  13.11: 89 502 просмотров  2 329 лайков на 24.11.",
         "url": "https://www.youtube.com/watch?v=-Tt-jvf1jo0"
       }
-    ]
+    ],
+    "production_status": "Первая часть назначена на30.11 09:00 МСК после финалаCH13",
+    "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-8258374633878304326"
   },
   "reserve": [
     {
@@ -93,44 +95,32 @@
     "no_extra_shorts_without_demand": true,
     "last_completed_arc": "Tenebris Somnia",
     "research_limitations": "Нет полных временных рядов 7/30 дней и исчерпывающего аудита конкуренции. Финал Tenebris отдельно не проверен.",
-    "production_check": "28.11: подтверждена публичная часть4;часть5 на28.11 09:00,новый финал6 Пробуждение на29.11 09:00. Readback и SHA256 обоих MP4 совпали. Финал6:141.542с,12реплик,check_episode.py PASS,run46106260084. Запас двух ближайших будущих утренних публикаций2/2. Прямой Metricool.",
+    "production_check": "29.11: CH13part5 подтверждена публично;финал6 на29.11 09:00 и новая Leviathan:Rhino part1 Деревня на пути на30.11 09:00. Реальные MP4,readback и SHA256 совпали. Новый выпуск138с,12реплик,check_episode.py PASS,run46214457369. Запас2/2 ближайших будущих утр. Прямой Metricool.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
     "active_storylines": [
-      "CH13: Rest Stop"
+      "CH13: Rest Stop",
+      "Leviathan: Rhino"
     ],
     "approved_next": "Leviathan: Rhino"
   },
   "next_daily_plan": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "state": "scheduled",
     "planned_count": 1,
-    "reason": "ФиналCH13 подготовлен и фактически принят Metricool",
+    "reason": "Начало следующей игры из Planner;реальный видеопост подтверждён",
     "slots": [
       {
         "target_time": "09:00",
-        "game": "CH13: Rest Stop",
-        "episode": "Часть6. Пробуждение",
+        "game": "Leviathan: Rhino",
+        "episode": "Часть1. Деревня на пути",
         "action": "Автоматическая публикация подтверждённого видеопоста",
-        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=770767331480784735"
+        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-8258374633878304326"
       }
     ]
   },
   "confirmed_queue": [
-    {
-      "episode": "episodes/ch13-rest-stop-part5-20261128",
-      "game": "CH13: Rest Stop",
-      "part": 5,
-      "status": "SCHEDULED",
-      "scheduled_at": "2026-11-28T09:00:00+03:00",
-      "metricool_id": 443853816,
-      "metricool_uuid": "-2946824161619261588",
-      "media_url": "https://static.metricool.com/planner/202611/7805582-file-6384622267902112790.mp4",
-      "sha256": "765cd99a40fc4d44873fcc20a7c438caafe00cd7e733b6a707a2378b4d90f54e",
-      "run_id": 45926609807,
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-2946824161619261588"
-    },
     {
       "episode": "episodes/ch13-rest-stop-part6-20261129",
       "game": "CH13: Rest Stop",
@@ -143,8 +133,21 @@
       "sha256": "0d244555e6564ec62ddf8460f2528fa42693063ad8ac24ac4b811cbc5659d532",
       "run_id": 46106260084,
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=770767331480784735"
+    },
+    {
+      "episode": "episodes/leviathan-rhino-part1-20261130",
+      "game": "Leviathan: Rhino",
+      "part": 1,
+      "status": "SCHEDULED",
+      "scheduled_at": "2026-11-30T09:00:00+03:00",
+      "metricool_id": 446016272,
+      "metricool_uuid": "-8258374633878304326",
+      "media_url": "https://static.metricool.com/planner/202611/7805582-file-10299335390882309966.mp4",
+      "sha256": "bf30edf7e5f95a1ca59549bb583dd0c9c98ea78108b50d6c73cfedabc2827ad8",
+      "run_id": 46214457369,
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-8258374633878304326"
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-11-28T07:14:45.804513+03:00"
+  "production_updated_at": "2026-11-29T05:14:06.222746+03:00"
 }
