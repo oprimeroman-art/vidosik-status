@@ -96,7 +96,7 @@
     "no_extra_shorts_without_demand": true,
     "last_completed_arc": "CH13: Rest Stop",
     "research_limitations": "Нет полных временных рядов 7/30 дней и исчерпывающего аудита конкуренции. Финал Tenebris отдельно не проверен.",
-    "production_check": "30.11: CH13финал6 публичен;Leviathanpart1 на30.11 09:00,новыйpart2 на01.12 09:00. Полный CH13из6точных опубликованных мастеров назначен30.11 18:00;641.958с,один старт/финал,без новых заставок/затемнений. Все3видеопоста readback/SHA256 подтверждены;Shortsзапас2/2.",
+    "production_check": "30.11: свежая повторная сверка прямого Metricool,всех16состояний выпусков,3полныхфильмов,ledger ислотов. Leviathan1 на30.11 09:00,Leviathan2 на01.12 09:00,полныйCH13 на30.11 18:00 приняты PENDING;все3 MP4 повторно скачаны,SHA256совпали. ЗапасShorts2/2,неизвестных отправокнет.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -132,7 +132,8 @@
       "media_url": "https://static.metricool.com/planner/202611/7805582-file-10299335390882309966.mp4",
       "sha256": "bf30edf7e5f95a1ca59549bb583dd0c9c98ea78108b50d6c73cfedabc2827ad8",
       "run_id": 46214457369,
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-8258374633878304326"
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-8258374633878304326",
+      "kind": "short"
     },
     {
       "episode": "episodes/leviathan-rhino-part2-20261201",
@@ -145,11 +146,12 @@
       "media_url": "https://static.metricool.com/planner/202611/7805582-file-9513434368536680330.mp4",
       "sha256": "fd67eb01016ce1a3e8810cefffbbd6aa8cf6f7071f1e26c3caa7ae96e64f0ba2",
       "run_id": 46338870697,
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=5493491643778615710"
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=5493491643778615710",
+      "kind": "short"
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-11-30T05:17:43.063128+03:00",
+  "production_updated_at": "2026-11-30T07:03:46.516226+03:00",
   "full_film_queue": [
     {
       "game": "CH13: Rest Stop",
@@ -161,7 +163,8 @@
       "media_url": "https://static.metricool.com/planner/202611/7805582-file-5298122530179112617.mp4",
       "sha256": "a7e2e47896e0a2b0c2b5d0078b0e42c3491b9db53ea56d0244c308daa59e4386",
       "duration_seconds": 641.958333,
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=6911602433682197420"
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=6911602433682197420",
+      "part": "full"
     }
   ]
 }
