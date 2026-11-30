@@ -4,11 +4,11 @@
   "snapshot_label": "24 ноября 2026 · игровая разведка · план на 25 ноября",
   "editorial_purpose": "Выбор следующей игры для полного сюжетного пересказа, не аналитика собственного канала",
   "current": {
-    "game": "CH13: Rest Stop",
-    "status": "published",
-    "published_parts": 5,
-    "summary": "Часть5 опубликована28.11;финал6 назначен на29.11 09:00 МСК. НачалоLeviathan:Rhino назначено на30.11 09:00. Оба MP4 подтверждены прямым Metricool и SHA256.",
-    "public_url": "https://www.youtube.com/shorts/jD1glIwBt6I"
+    "game": "Leviathan: Rhino",
+    "status": "scheduled",
+    "published_parts": 0,
+    "summary": "Часть1 назначена на30.11 09:00,часть2 на01.12 09:00 МСК. CH13финал6 опубликован29.11.",
+    "previous_series_public_url": "https://www.youtube.com/shorts/VSjuI9nE1Os"
   },
   "next": {
     "game": "Leviathan: Rhino",
@@ -52,7 +52,8 @@
     "F.E.A.R. 2",
     "Postal",
     "Half-Life",
-    "Tenebris Somnia"
+    "Tenebris Somnia",
+    "CH13: Rest Stop"
   ],
   "owner_rules": {
     "no_approval_buttons": true,
@@ -93,14 +94,13 @@
     "youtube_market_snapshot": "Первые до 25 результатов каждого Gaming-чарта: GTA VI и Minecraft заметны во всех регионах. Leviathan подтверждена независимыми прохождениями, не чартовым лидерством.",
     "no_channel_analytics": true,
     "no_extra_shorts_without_demand": true,
-    "last_completed_arc": "Tenebris Somnia",
+    "last_completed_arc": "CH13: Rest Stop",
     "research_limitations": "Нет полных временных рядов 7/30 дней и исчерпывающего аудита конкуренции. Финал Tenebris отдельно не проверен.",
-    "production_check": "29.11: свежая повторная проверка прямого Metricool и всех состояний/реестров. ФиналCH13 на29.11 09:00 и Leviathanpart1 на30.11 09:00 подтверждены PENDING с реальными MP4;оба SHA256 совпали. Запас2/2. Неизвестных отправок и незавершённых мастеров нет;повторная отправка не выполнялась.",
+    "production_check": "30.11: финалCH13 опубликован;Leviathanpart1 на30.11 09:00 и новыйpart2 Один в деревне на01.12 09:00,оба реальных MP4 проверены readback и SHA256. Запас2/2. Part2:141.542с,check_episode.py PASS,run46338870697.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
     "active_storylines": [
-      "CH13: Rest Stop",
       "Leviathan: Rhino"
     ],
     "approved_next": "Leviathan: Rhino"
@@ -122,19 +122,6 @@
   },
   "confirmed_queue": [
     {
-      "episode": "episodes/ch13-rest-stop-part6-20261129",
-      "game": "CH13: Rest Stop",
-      "part": 6,
-      "status": "SCHEDULED",
-      "scheduled_at": "2026-11-29T09:00:00+03:00",
-      "metricool_id": 445127733,
-      "metricool_uuid": "770767331480784735",
-      "media_url": "https://static.metricool.com/planner/202611/7805582-file-6033387432265407233.mp4",
-      "sha256": "0d244555e6564ec62ddf8460f2528fa42693063ad8ac24ac4b811cbc5659d532",
-      "run_id": 46106260084,
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=770767331480784735"
-    },
-    {
       "episode": "episodes/leviathan-rhino-part1-20261130",
       "game": "Leviathan: Rhino",
       "part": 1,
@@ -146,8 +133,21 @@
       "sha256": "bf30edf7e5f95a1ca59549bb583dd0c9c98ea78108b50d6c73cfedabc2827ad8",
       "run_id": 46214457369,
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-8258374633878304326"
+    },
+    {
+      "episode": "episodes/leviathan-rhino-part2-20261201",
+      "game": "Leviathan: Rhino",
+      "part": 2,
+      "status": "SCHEDULED",
+      "scheduled_at": "2026-12-01T09:00:00+03:00",
+      "metricool_id": 447083878,
+      "metricool_uuid": "5493491643778615710",
+      "media_url": "https://static.metricool.com/planner/202611/7805582-file-9513434368536680330.mp4",
+      "sha256": "fd67eb01016ce1a3e8810cefffbbd6aa8cf6f7071f1e26c3caa7ae96e64f0ba2",
+      "run_id": 46338870697,
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=5493491643778615710"
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-11-29T07:00:41.273210+03:00"
+  "production_updated_at": "2026-11-30T05:14:08.608190+03:00"
 }
