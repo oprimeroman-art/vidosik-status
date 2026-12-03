@@ -99,7 +99,7 @@
     "no_extra_shorts_without_demand": true,
     "last_completed_arc": "CH13: Rest Stop",
     "research_limitations": "Нет полных временных рядов 7/30 дней и исчерпывающего аудита конкуренции. Финал Tenebris отдельно не проверен.",
-    "production_check": "03.12: обнаружены ERROR лимитааккаунта уLeviathan1 иполногоCH13 за30.11. СуществующиеUUIDперенесенына03.12 09:00/18:00;readback/SHA256подтверждены. Часть2PUBLISHED01.12. Новыйpart3Призраки дома на04.12 09:00,138.667с,check_episodePASS,run47016800108. Два ближайших утра с реальными MP4.",
+    "production_check": "03.12: свежая повторная сверка20состояний выпусков/фильмов,ledger,слотов ипрямогоMetricool. Leviathan1 на03.12 09:00,Leviathan3 на04.12 09:00,полныйCH13 на03.12 18:00 PENDING;все3MP4повторно скачаны,SHA256совпали. ЗапасShorts2/2;неизвестных отправокнет. Публикация ещё не заявляется.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -150,7 +150,7 @@
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-12-03T05:10:08.462250+03:00",
+  "production_updated_at": "2026-12-03T07:06:04.679296+03:00",
   "full_film_queue": [
     {
       "episode": "full_films/ch13-rest-stop-full-status.json",
