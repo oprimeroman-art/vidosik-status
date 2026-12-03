@@ -5,10 +5,13 @@
   "editorial_purpose": "Выбор следующей игры для полного сюжетного пересказа, не аналитика собственного канала",
   "current": {
     "game": "Leviathan: Rhino",
-    "status": "scheduled",
-    "published_parts": 0,
-    "summary": "Часть1 назначена на30.11 09:00,часть2 на01.12 09:00 МСК. CH13финал6 опубликован29.11.",
-    "previous_series_public_url": "https://www.youtube.com/shorts/VSjuI9nE1Os"
+    "status": "published_with_recovery",
+    "published_parts": 1,
+    "published_part_numbers": [
+      2
+    ],
+    "summary": "Часть2 публична01.12. Часть1 не вышла30.11 из-за лимита Metricool и перенесена тем жеUUID на03.12 09:00. Новая часть3 на04.12 09:00.",
+    "public_url": "https://www.youtube.com/shorts/9EgMrBS0mIo"
   },
   "next": {
     "game": "Leviathan: Rhino",
@@ -96,7 +99,7 @@
     "no_extra_shorts_without_demand": true,
     "last_completed_arc": "CH13: Rest Stop",
     "research_limitations": "Нет полных временных рядов 7/30 дней и исчерпывающего аудита конкуренции. Финал Tenebris отдельно не проверен.",
-    "production_check": "30.11: свежая повторная сверка прямого Metricool,всех16состояний выпусков,3полныхфильмов,ledger ислотов. Leviathan1 на30.11 09:00,Leviathan2 на01.12 09:00,полныйCH13 на30.11 18:00 приняты PENDING;все3 MP4 повторно скачаны,SHA256совпали. ЗапасShorts2/2,неизвестных отправокнет.",
+    "production_check": "03.12: обнаружены ERROR лимитааккаунта уLeviathan1 иполногоCH13 за30.11. СуществующиеUUIDперенесенына03.12 09:00/18:00;readback/SHA256подтверждены. Часть2PUBLISHED01.12. Новыйpart3Призраки дома на04.12 09:00,138.667с,check_episodePASS,run47016800108. Два ближайших утра с реальными MP4.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -106,17 +109,15 @@
     "approved_next": "Leviathan: Rhino"
   },
   "next_daily_plan": {
-    "date": "2026-12-01",
+    "date": "2026-12-04",
     "state": "scheduled",
     "planned_count": 1,
-    "reason": "Следующая оригинальная часть текущей истории уже принята Metricool",
     "slots": [
       {
         "target_time": "09:00",
         "game": "Leviathan: Rhino",
-        "episode": "Часть2. Один в деревне",
-        "action": "Автоматическая публикация проверенного видео",
-        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=5493491643778615710"
+        "episode": "Часть3. Призраки дома",
+        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=7009560666967329564"
       }
     ]
   },
@@ -125,46 +126,55 @@
       "episode": "episodes/leviathan-rhino-part1-20261130",
       "game": "Leviathan: Rhino",
       "part": 1,
+      "kind": "short",
       "status": "SCHEDULED",
-      "scheduled_at": "2026-11-30T09:00:00+03:00",
-      "metricool_id": 446016272,
+      "scheduled_at": "2026-12-03T09:00:00+03:00",
+      "metricool_id": 451899279,
       "metricool_uuid": "-8258374633878304326",
       "media_url": "https://static.metricool.com/planner/202611/7805582-file-10299335390882309966.mp4",
       "sha256": "bf30edf7e5f95a1ca59549bb583dd0c9c98ea78108b50d6c73cfedabc2827ad8",
-      "run_id": 46214457369,
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-8258374633878304326",
-      "kind": "short"
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-8258374633878304326"
     },
     {
-      "episode": "episodes/leviathan-rhino-part2-20261201",
+      "episode": "episodes/leviathan-rhino-part3-20261204",
       "game": "Leviathan: Rhino",
-      "part": 2,
+      "part": 3,
+      "kind": "short",
       "status": "SCHEDULED",
-      "scheduled_at": "2026-12-01T09:00:00+03:00",
-      "metricool_id": 447083878,
-      "metricool_uuid": "5493491643778615710",
-      "media_url": "https://static.metricool.com/planner/202611/7805582-file-9513434368536680330.mp4",
-      "sha256": "fd67eb01016ce1a3e8810cefffbbd6aa8cf6f7071f1e26c3caa7ae96e64f0ba2",
-      "run_id": 46338870697,
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=5493491643778615710",
-      "kind": "short"
+      "scheduled_at": "2026-12-04T09:00:00+03:00",
+      "metricool_id": 451906363,
+      "metricool_uuid": "7009560666967329564",
+      "media_url": "https://static.metricool.com/planner/202612/7805582-file-14817420569637379948.mp4",
+      "sha256": "94bdc02ca5c8717c289b586ca1295489d0ac205bd842cea85e6b13040eb0be49",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=7009560666967329564"
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-11-30T07:03:46.516226+03:00",
+  "production_updated_at": "2026-12-03T05:10:08.462250+03:00",
   "full_film_queue": [
     {
+      "episode": "full_films/ch13-rest-stop-full-status.json",
       "game": "CH13: Rest Stop",
+      "part": "full",
       "kind": "full_film",
       "status": "SCHEDULED",
-      "scheduled_at": "2026-11-30T18:00:00+03:00",
-      "metricool_id": 447087783,
+      "scheduled_at": "2026-12-03T18:00:00+03:00",
+      "metricool_id": 451899299,
       "metricool_uuid": "6911602433682197420",
       "media_url": "https://static.metricool.com/planner/202611/7805582-file-5298122530179112617.mp4",
       "sha256": "a7e2e47896e0a2b0c2b5d0078b0e42c3491b9db53ea56d0244c308daa59e4386",
-      "duration_seconds": 641.958333,
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=6911602433682197420",
-      "part": "full"
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=6911602433682197420"
+    }
+  ],
+  "delivery_incidents": [
+    {
+      "date": "2026-11-30",
+      "error": "You have reached your Metricool account limit.",
+      "affected_games": [
+        "Leviathan: Rhino part1",
+        "CH13full"
+      ],
+      "resolution": "Existing UUIDs rescheduled3Dec and media hashes verified;PENDING,not yet public"
     }
   ]
 }
