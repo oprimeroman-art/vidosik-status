@@ -100,7 +100,7 @@
     "no_extra_shorts_without_demand": true,
     "last_completed_arc": "CH13: Rest Stop",
     "research_limitations": "Нет полных временных рядов 7/30 дней и исчерпывающего аудита конкуренции. Финал Tenebris отдельно не проверен.",
-    "production_check": "04.12: перваячастьLeviathan иполныйCH13 подтвержденыPUBLISHED. Сегоднячасть3 на09:00;новыйфинал4 Последний день на05.12 09:00. РеальныеMP4,readbackиSHA256совпали;запас2/2. Финал146.333с,check_episodePASS,run47249579834. ЗакрыватьLeviathanтолько после фактического выхода4.",
+    "production_check": "04.12 07:00 МСК: свежая очередь Metricool сверена за 04–06.12. Два ближайших будущих утра обеспечены реальными MP4: часть 3 — 04.12 09:00, финал 4 — 05.12 09:00. Оба provider PENDING; SHA256 скачанных видео совпал с проверенными мастерами. Новых отправок и дублей нет. 06.12 пока свободно; следующая игра определяется Planner после финала.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -134,7 +134,10 @@
       "media_url": "https://static.metricool.com/planner/202612/7805582-file-14817420569637379948.mp4",
       "sha256": "94bdc02ca5c8717c289b586ca1295489d0ac205bd842cea85e6b13040eb0be49",
       "run_id": 47016800108,
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=7009560666967329564"
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=7009560666967329564",
+      "verified_at": "2026-12-04T07:04:54.555015+03:00",
+      "provider_status": "PENDING",
+      "media_sha256_verified": true
     },
     {
       "episode": "episodes/leviathan-rhino-part4-20261205",
@@ -147,11 +150,14 @@
       "media_url": "https://static.metricool.com/planner/202612/7805582-file-2768045516664026818.mp4",
       "sha256": "0d18b456cf55fe5683571fa4faa3d3284be8130f68a1b734e0973e43a8ef62e0",
       "run_id": 47249579834,
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4569939517899885128"
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4569939517899885128",
+      "verified_at": "2026-12-04T07:04:54.419311+03:00",
+      "provider_status": "PENDING",
+      "media_sha256_verified": true
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-12-04T05:16:20.697005+03:00",
+  "production_updated_at": "2026-12-04T07:05:20.752541+03:00",
   "full_film_queue": [],
   "delivery_incidents": [
     {
