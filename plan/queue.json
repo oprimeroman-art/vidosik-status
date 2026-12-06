@@ -1,55 +1,52 @@
 {
   "schema": 2,
-  "snapshot_date": "2026-11-24",
-  "snapshot_label": "24 ноября 2026 · игровая разведка · план на 25 ноября",
+  "snapshot_date": "2026-12-06",
+  "snapshot_label": "6 декабря 2026 · план на 7 декабря",
   "editorial_purpose": "Выбор следующей игры для полного сюжетного пересказа, не аналитика собственного канала",
   "current": {
-    "game": "Leviathan: Rhino",
+    "game": "Five Signals",
     "status": "published",
-    "published_parts": 2,
+    "published_parts": 1,
     "published_part_numbers": [
-      1,
-      2
+      1
     ],
-    "summary": "Части1 и2 опубликованы. Часть3 назначена04.12 09:00,финал4 —05.12 09:00 МСК.",
-    "public_url": "https://www.youtube.com/shorts/FoFWpWV_2K8"
+    "summary": "Часть 1 опубликована 06.12 в 09:02 МСК.",
+    "public_url": "https://www.youtube.com/shorts/83KUurMyhZ8"
   },
   "next": {
-    "game": "Leviathan: Rhino",
+    "game": "Sitter",
     "approved": true,
     "approval": "editorial-autoselection",
-    "status": "Следующая игра после CH13",
-    "handoff": "После завершения CH13 и проверки охвата концовок Tenebris; проверить финал Leviathan по полному прохождению.",
-    "reason": "Релиз 06.11, короткая история старика перед неизбежной катастрофой; высокий RU и подтверждённый международный спрос, прохождения около часа. Фаза спада первой волны (T+18); конкуренция пересказов не измерена.",
+    "status": "После Five Signals",
+    "handoff": "Начать после канонического финала Five Signals.",
+    "reason": "Релиз 12.11 (T+24); детектив расследует смерть бабушки в меняющемся доме. Полное прохождение около 70–90 минут. Сильный RU, скромнее международный сигнал; конкуренция не измерена.",
     "evidence": [
       {
-        "text": "Kuplinov ► Play  14.11: 928 990 просмотров  31 649 лайков на 24.11.",
-        "url": "https://www.youtube.com/watch?v=pG3v_8sbCe8"
+        "text": "Куплинов 24.11: 931 208 просмотров на 06.12.",
+        "url": "https://www.youtube.com/watch?v=l2h1NH8Jqks"
       },
       {
-        "text": "perpetuumworld  14.11: 58 004 просмотров  1 360 лайков на 24.11.",
-        "url": "https://www.youtube.com/watch?v=sWmzIB2tcPI"
+        "text": "HGH Horror Games House 05.12: 5 260 просмотров на 06.12; полное прохождение 1:10:46.",
+        "url": "https://www.youtube.com/watch?v=yttx-UVWgsQ"
       },
       {
-        "text": "The Outer Middle Show  13.11: 89 502 просмотров  2 329 лайков на 24.11.",
-        "url": "https://www.youtube.com/watch?v=-Tt-jvf1jo0"
+        "text": "Setone Games 12.11: полный релиз с финалом истории.",
+        "url": "https://steamcommunity.com/app/3751490/allnews/"
       }
-    ],
-    "production_status": "Первая часть назначена на30.11 09:00 МСК после финалаCH13",
-    "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-8258374633878304326"
+    ]
   },
   "reserve": [
     {
-      "game": "Five Signals",
-      "note": "Куплинов 10.11: 737 882 просмотра на 24.11; свежий независимый охват не подтверждён."
+      "game": "Last Inspection",
+      "note": "Куплинов 03.12: 642 982 просмотра на 06.12; несколько концовок, проверить полный канон."
     },
     {
-      "game": "BrokenLore: DON’T LIE",
-      "note": "Куплинов 13.11: 555 307; FLONDI 11.11: 63 205; международный охват в выборке слабый."
+      "game": "SOMBRAS: negative frames",
+      "note": "Релиз 03.12; психологическая история фотографа, спрос и финал пока не проверены."
     },
     {
-      "game": "Ravenhill: Initiation",
-      "note": "Релиз 22.11; сюжетный хоррор, но свежие RU/US результаты поиска пусты; полнота истории не проверена."
+      "game": "Cronos: Lazarus",
+      "note": "Сюжетное DLC 03.12; проверить длительность и спрос."
     }
   ],
   "closed": [
@@ -57,7 +54,8 @@
     "Postal",
     "Half-Life",
     "Tenebris Somnia",
-    "CH13: Rest Stop"
+    "CH13: Rest Stop",
+    "Leviathan: Rhino"
   ],
   "owner_rules": {
     "no_approval_buttons": true,
@@ -93,98 +91,30 @@
   "meta": {
     "data_type": "dated editorial snapshot",
     "public_info_only": true,
-    "update_cadence": "Ежедневно в 13:00 МСК — план на следующий день",
-    "source": "StopGame → PlayGround → IGM.gg → Куплинов → SNG Games → YouTube RU/US/GB/JP, 24.11",
-    "youtube_market_snapshot": "Первые до 25 результатов каждого Gaming-чарта: GTA VI и Minecraft заметны во всех регионах. Leviathan подтверждена независимыми прохождениями, не чартовым лидерством.",
-    "no_channel_analytics": true,
-    "no_extra_shorts_without_demand": true,
-    "last_completed_arc": "CH13: Rest Stop",
-    "research_limitations": "Нет полных временных рядов 7/30 дней и исчерпывающего аудита конкуренции. Финал Tenebris отдельно не проверен.",
-    "production_check": "04.12 07:00 МСК: свежая очередь Metricool сверена за 04–06.12. Два ближайших будущих утра обеспечены реальными MP4: часть 3 — 04.12 09:00, финал 4 — 05.12 09:00. Оба provider PENDING; SHA256 скачанных видео совпал с проверенными мастерами. Новых отправок и дублей нет. 06.12 пока свободно; следующая игра определяется Planner после финала.",
-    "publication_provider": "direct Metricool"
+    "source": "StopGame → PlayGround → IGM → Куплинов → SNG Games → YouTube RU/US, 06.12",
+    "youtube_market_snapshot": "В доступной части RU/US Gaming заметны GTA VI, Minecraft, Fortnite и киберспорт.",
+    "research_limitations": "Нет сопоставимых рядов 7/30 дней и полного аудита конкуренции.",
+    "no_channel_analytics": true
   },
   "rotation": {
     "active_storylines": [
-      "Leviathan: Rhino"
+      "Five Signals"
     ],
-    "approved_next": "Leviathan: Rhino"
+    "approved_next": "Sitter"
   },
   "next_daily_plan": {
-    "date": "2026-12-05",
-    "state": "scheduled",
+    "date": "2026-12-07",
+    "state": "provisional",
+    "reason": "Продолжить начатую историю; свежий спрос не обосновывает дополнительные слоты.",
     "planned_count": 1,
     "slots": [
       {
-        "target_time": "09:00",
-        "game": "Leviathan: Rhino",
-        "episode": "Часть4. Последний день",
-        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4569939517899885128"
+        "target_time": "08:00",
+        "game": "Five Signals",
+        "action": "continue",
+        "episode": "Часть 2",
+        "reason": "Часть 1 опубликована 06.12."
       }
     ]
-  },
-  "confirmed_queue": [
-    {
-      "episode": "episodes/leviathan-rhino-part3-20261204",
-      "game": "Leviathan: Rhino",
-      "part": 3,
-      "status": "SCHEDULED",
-      "scheduled_at": "2026-12-04T09:00:00+03:00",
-      "metricool_id": 451906363,
-      "metricool_uuid": "7009560666967329564",
-      "media_url": "https://static.metricool.com/planner/202612/7805582-file-14817420569637379948.mp4",
-      "sha256": "94bdc02ca5c8717c289b586ca1295489d0ac205bd842cea85e6b13040eb0be49",
-      "run_id": 47016800108,
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=7009560666967329564",
-      "verified_at": "2026-12-04T07:04:54.555015+03:00",
-      "provider_status": "PENDING",
-      "media_sha256_verified": true
-    },
-    {
-      "episode": "episodes/leviathan-rhino-part4-20261205",
-      "game": "Leviathan: Rhino",
-      "part": 4,
-      "status": "SCHEDULED",
-      "scheduled_at": "2026-12-05T09:00:00+03:00",
-      "metricool_id": 453491392,
-      "metricool_uuid": "4569939517899885128",
-      "media_url": "https://static.metricool.com/planner/202612/7805582-file-2768045516664026818.mp4",
-      "sha256": "0d18b456cf55fe5683571fa4faa3d3284be8130f68a1b734e0973e43a8ef62e0",
-      "run_id": 47249579834,
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4569939517899885128",
-      "verified_at": "2026-12-04T07:04:54.419311+03:00",
-      "provider_status": "PENDING",
-      "media_sha256_verified": true
-    }
-  ],
-  "prepared_queue": [],
-  "production_updated_at": "2026-12-04T07:05:20.752541+03:00",
-  "full_film_queue": [],
-  "delivery_incidents": [
-    {
-      "date": "2026-11-30",
-      "error": "You have reached your Metricool account limit.",
-      "affected_games": [
-        "Leviathan: Rhino part1",
-        "CH13full"
-      ],
-      "resolution": "Existing UUIDs rescheduled3Dec and media hashes verified;PENDING,not yet public"
-    }
-  ],
-  "published_full_films": [
-    {
-      "game": "CH13: Rest Stop",
-      "status": "PUBLISHED",
-      "public_url": "https://www.youtube.com/watch?v=ibnXZ2BnDCI",
-      "metricool_id": 451899299,
-      "sha256": "a7e2e47896e0a2b0c2b5d0078b0e42c3491b9db53ea56d0244c308daa59e4386",
-      "verified_at": "2026-12-04T05:04:46.921703+03:00"
-    }
-  ],
-  "production_handoff": {
-    "current_finale_part": 4,
-    "close_after_provider_published": true,
-    "no_part5": true,
-    "next_game_source": "Fresh Planner editorial selection;existing next.game still names current Leviathan and must not restart it",
-    "full_film": "Compile exact published parts1–4 only after finale public"
   }
 }
