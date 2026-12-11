@@ -10,7 +10,7 @@
     "published_part_numbers": [
       1
     ],
-    "summary": "Часть 1 опубликована 06.12 в 09:02 МСК.",
+    "summary": "Первая часть публична. Продолжение ожидает проверки сюжета; в очереди Shorts нет.",
     "public_url": "https://www.youtube.com/shorts/83KUurMyhZ8"
   },
   "next": {
@@ -94,7 +94,9 @@
     "source": "StopGame → PlayGround → IGM → Куплинов → SNG Games → YouTube RU/US, 06.12",
     "youtube_market_snapshot": "В доступной части RU/US Gaming заметны GTA VI, Minecraft, Fortnite и киберспорт.",
     "research_limitations": "Нет сопоставимых рядов 7/30 дней и полного аудита конкуренции.",
-    "no_channel_analytics": true
+    "no_channel_analytics": true,
+    "production_check": "11.12: свежая очередь Metricool проверена за11–13.12. Запланированных Shorts нет. Продолжение Five Signals ожидает проверки сюжета. Полный Leviathan готов,MP4 проверен и назначен11.12 18:00 МСК;provider PENDING,пока не опубликован.",
+    "publication_provider": "direct Metricool"
   },
   "rotation": {
     "active_storylines": [
@@ -103,18 +105,37 @@
     "approved_next": "Sitter"
   },
   "next_daily_plan": {
-    "date": "2026-12-07",
-    "state": "provisional",
-    "reason": "Продолжить начатую историю; свежий спрос не обосновывает дополнительные слоты.",
-    "planned_count": 1,
-    "slots": [
-      {
-        "target_time": "08:00",
-        "game": "Five Signals",
-        "action": "continue",
-        "episode": "Часть 2",
-        "reason": "Часть 1 опубликована 06.12."
-      }
-    ]
-  }
+    "date": "2026-12-11",
+    "state": "blocked",
+    "planned_count": 0,
+    "slots": [],
+    "reason": "Продолжение Five Signals ожидает проверки событий; подтверждённых видеопостов Shorts нет."
+  },
+  "confirmed_queue": [],
+  "prepared_queue": [],
+  "full_film_queue": [
+    {
+      "game": "Leviathan: Rhino",
+      "kind": "full_film",
+      "status": "SCHEDULED",
+      "scheduled_at": "2026-12-11T18:00:00+03:00",
+      "metricool_id": 463321507,
+      "metricool_uuid": "-8287203546311408509",
+      "media_url": "https://static.metricool.com/planner/202612/7805582-file-2627326791612878759.mp4",
+      "sha256": "cf2bc0c75eb51623583fa4eaeafa0e8e86fba2631a76ac94dce265c48c0f6d11",
+      "duration_seconds": 519.666667,
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-8287203546311408509",
+      "verified_at": "2026-12-11T05:12:24.886642+03:00",
+      "provider_status": "PENDING"
+    }
+  ],
+  "production_updated_at": "2026-12-11T05:13:02.302254+03:00",
+  "production_blockers": [
+    {
+      "game": "Five Signals",
+      "part": 2,
+      "stage": "source_verification",
+      "summary": "Проверяем события продолжения перед производством. Источники пока подтверждают только уже рассказанную завязку."
+    }
+  ]
 }
