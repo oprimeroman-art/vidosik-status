@@ -10,7 +10,7 @@
     "published_part_numbers": [
       1
     ],
-    "summary": "Первая часть публична. Продолжение ожидает проверки сюжета; в очереди Shorts нет.",
+    "summary": "Часть1 публична. Часть2 назначена11.12 09:00,часть3 —12.12 09:00 МСК. Серия продолжается.",
     "public_url": "https://www.youtube.com/shorts/83KUurMyhZ8"
   },
   "next": {
@@ -95,7 +95,7 @@
     "youtube_market_snapshot": "В доступной части RU/US Gaming заметны GTA VI, Minecraft, Fortnite и киберспорт.",
     "research_limitations": "Нет сопоставимых рядов 7/30 дней и полного аудита конкуренции.",
     "no_channel_analytics": true,
-    "production_check": "11.12: свежая очередь Metricool проверена за11–13.12. Запланированных Shorts нет. Продолжение Five Signals ожидает проверки сюжета. Полный Leviathan готов,MP4 проверен и назначен11.12 18:00 МСК;provider PENDING,пока не опубликован.",
+    "production_check": "11.12: блокировка продолжения Five Signals снята по проверенному прохождению с картами и скриншотами. Новые части2 и3 приняты Metricool на11.12 и12.12 09:00 МСК. MP4 скачаны обратно,SHA256 совпали;запас2/2. Полный Leviathan остаётся11.12 18:00. Все три provider PENDING,пока не опубликованы.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -105,13 +105,55 @@
     "approved_next": "Sitter"
   },
   "next_daily_plan": {
-    "date": "2026-12-11",
-    "state": "blocked",
-    "planned_count": 0,
-    "slots": [],
-    "reason": "Продолжение Five Signals ожидает проверки событий; подтверждённых видеопостов Shorts нет."
+    "date": "2026-12-12",
+    "state": "scheduled",
+    "planned_count": 1,
+    "slots": [
+      {
+        "target_time": "09:00",
+        "game": "Five Signals",
+        "episode": "Часть3. Машина в бассейне",
+        "metricool_id": 463404622,
+        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-6742715622963986356"
+      }
+    ]
   },
-  "confirmed_queue": [],
+  "confirmed_queue": [
+    {
+      "episode": "episodes/five-signals-part2-20261211",
+      "game": "Five Signals",
+      "part": 2,
+      "title": "Сюжет Five Signals — Часть 2. Школа и провода",
+      "status": "SCHEDULED",
+      "scheduled_at": "2026-12-11T09:00:00+03:00",
+      "metricool_id": 463404263,
+      "metricool_uuid": "7531563055195374634",
+      "media_url": "https://static.metricool.com/planner/202612/7805582-file-15093652053774738310.mp4",
+      "sha256": "7105e5d4b39be07f9399755dacfee26d320d616416001f9003f772a34c1a8198",
+      "run_id": 48711534336,
+      "duration_seconds": 58.75,
+      "provider_status": "PENDING",
+      "verified_at": "2026-12-11T07:18:22.909962+03:00",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=7531563055195374634"
+    },
+    {
+      "episode": "episodes/five-signals-part3-20261212",
+      "game": "Five Signals",
+      "part": 3,
+      "title": "Сюжет Five Signals — Часть 3. Машина в бассейне",
+      "status": "SCHEDULED",
+      "scheduled_at": "2026-12-12T09:00:00+03:00",
+      "metricool_id": 463404622,
+      "metricool_uuid": "-6742715622963986356",
+      "media_url": "https://static.metricool.com/planner/202612/7805582-file-16997861357976287421.mp4",
+      "sha256": "e1cb83fb6338cc56d6356d14470a93c1f93ab48db18c4ced8a647132e0a21417",
+      "run_id": 48711534859,
+      "duration_seconds": 59.25,
+      "provider_status": "PENDING",
+      "verified_at": "2026-12-11T07:19:01.273132+03:00",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-6742715622963986356"
+    }
+  ],
   "prepared_queue": [],
   "full_film_queue": [
     {
@@ -125,17 +167,10 @@
       "sha256": "cf2bc0c75eb51623583fa4eaeafa0e8e86fba2631a76ac94dce265c48c0f6d11",
       "duration_seconds": 519.666667,
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-8287203546311408509",
-      "verified_at": "2026-12-11T05:12:24.886642+03:00",
+      "verified_at": "2026-12-11T07:13:16.509261+03:00",
       "provider_status": "PENDING"
     }
   ],
-  "production_updated_at": "2026-12-11T05:13:02.302254+03:00",
-  "production_blockers": [
-    {
-      "game": "Five Signals",
-      "part": 2,
-      "stage": "source_verification",
-      "summary": "Проверяем события продолжения перед производством. Источники пока подтверждают только уже рассказанную завязку."
-    }
-  ]
+  "production_updated_at": "2026-12-11T07:19:35.614650+03:00",
+  "production_blockers": []
 }
