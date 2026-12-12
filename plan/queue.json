@@ -6,12 +6,13 @@
   "current": {
     "game": "Five Signals",
     "status": "published",
-    "published_parts": 1,
+    "published_parts": 2,
     "published_part_numbers": [
-      1
+      1,
+      2
     ],
-    "summary": "Часть1 публична. Часть2 назначена11.12 09:00,часть3 —12.12 09:00 МСК. Серия продолжается.",
-    "public_url": "https://www.youtube.com/shorts/83KUurMyhZ8"
+    "summary": "Части1 и2 публичны. Часть3 назначена12.12 09:00,часть4 —13.12 09:00 МСК. Серия продолжается.",
+    "public_url": "https://www.youtube.com/shorts/NQIhett70aQ"
   },
   "next": {
     "game": "Sitter",
@@ -95,7 +96,7 @@
     "youtube_market_snapshot": "В доступной части RU/US Gaming заметны GTA VI, Minecraft, Fortnite и киберспорт.",
     "research_limitations": "Нет сопоставимых рядов 7/30 дней и полного аудита конкуренции.",
     "no_channel_analytics": true,
-    "production_check": "11.12: блокировка продолжения Five Signals снята по проверенному прохождению с картами и скриншотами. Новые части2 и3 приняты Metricool на11.12 и12.12 09:00 МСК. MP4 скачаны обратно,SHA256 совпали;запас2/2. Полный Leviathan остаётся11.12 18:00. Все три provider PENDING,пока не опубликованы.",
+    "production_check": "12.12: часть2 Five Signals и полный Leviathan подтвержденыPUBLISHED. Сегоднячасть3 на09:00;новаячасть4 Частота принята на13.12 09:00 МСК. Оба реальныхMP4 сверены поSHA256;запас2/2. Части3/4 providerPENDING,ещё не опубликованы. СерияFive Signals продолжается.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -105,37 +106,20 @@
     "approved_next": "Sitter"
   },
   "next_daily_plan": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "state": "scheduled",
     "planned_count": 1,
     "slots": [
       {
         "target_time": "09:00",
         "game": "Five Signals",
-        "episode": "Часть3. Машина в бассейне",
-        "metricool_id": 463404622,
-        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-6742715622963986356"
+        "episode": "Часть4. Частота",
+        "metricool_id": 464760228,
+        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4216976148609650434"
       }
     ]
   },
   "confirmed_queue": [
-    {
-      "episode": "episodes/five-signals-part2-20261211",
-      "game": "Five Signals",
-      "part": 2,
-      "title": "Сюжет Five Signals — Часть 2. Школа и провода",
-      "status": "SCHEDULED",
-      "scheduled_at": "2026-12-11T09:00:00+03:00",
-      "metricool_id": 463404263,
-      "metricool_uuid": "7531563055195374634",
-      "media_url": "https://static.metricool.com/planner/202612/7805582-file-15093652053774738310.mp4",
-      "sha256": "7105e5d4b39be07f9399755dacfee26d320d616416001f9003f772a34c1a8198",
-      "run_id": 48711534336,
-      "duration_seconds": 58.75,
-      "provider_status": "PENDING",
-      "verified_at": "2026-12-11T07:18:22.909962+03:00",
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=7531563055195374634"
-    },
     {
       "episode": "episodes/five-signals-part3-20261212",
       "game": "Five Signals",
@@ -150,27 +134,39 @@
       "run_id": 48711534859,
       "duration_seconds": 59.25,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-11T07:19:01.273132+03:00",
+      "verified_at": "2026-12-12T05:06:45.013209+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-6742715622963986356"
+    },
+    {
+      "episode": "episodes/five-signals-part4-20261213",
+      "game": "Five Signals",
+      "part": 4,
+      "title": "Сюжет Five Signals — Часть 4. Частота",
+      "status": "SCHEDULED",
+      "scheduled_at": "2026-12-13T09:00:00+03:00",
+      "metricool_id": 464760228,
+      "metricool_uuid": "4216976148609650434",
+      "media_url": "https://static.metricool.com/planner/202612/7805582-file-16117655523442252359.mp4",
+      "sha256": "9ab16f5a1c525ff7e3ca258fbbdd9b6c211597755a4a9b029b662949a5212f1d",
+      "run_id": 48917543308,
+      "duration_seconds": 105.833333,
+      "provider_status": "PENDING",
+      "verified_at": "2026-12-12T05:14:42.151403+03:00",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4216976148609650434"
     }
   ],
   "prepared_queue": [],
-  "full_film_queue": [
+  "full_film_queue": [],
+  "production_updated_at": "2026-12-12T05:15:15.152970+03:00",
+  "production_blockers": [],
+  "published_full_films": [
     {
       "game": "Leviathan: Rhino",
-      "kind": "full_film",
-      "status": "SCHEDULED",
-      "scheduled_at": "2026-12-11T18:00:00+03:00",
+      "status": "PUBLISHED",
+      "public_url": "https://www.youtube.com/watch?v=0FXvu6yJ8ws",
       "metricool_id": 463321507,
-      "metricool_uuid": "-8287203546311408509",
-      "media_url": "https://static.metricool.com/planner/202612/7805582-file-2627326791612878759.mp4",
       "sha256": "cf2bc0c75eb51623583fa4eaeafa0e8e86fba2631a76ac94dce265c48c0f6d11",
-      "duration_seconds": 519.666667,
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-8287203546311408509",
-      "verified_at": "2026-12-11T07:13:16.509261+03:00",
-      "provider_status": "PENDING"
+      "verified_at": "2026-12-12T05:06:45.196454+03:00"
     }
-  ],
-  "production_updated_at": "2026-12-11T07:19:35.614650+03:00",
-  "production_blockers": []
+  ]
 }
