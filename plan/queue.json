@@ -1,19 +1,20 @@
 {
   "schema": 2,
-  "snapshot_date": "2026-12-06",
-  "snapshot_label": "6 декабря 2026 · план на 7 декабря",
+  "snapshot_date": "2026-12-13",
+  "snapshot_label": "13 декабря 2026 · план на 14 декабря",
   "editorial_purpose": "Выбор следующей игры для полного сюжетного пересказа, не аналитика собственного канала",
   "current": {
     "game": "Five Signals",
     "status": "published",
-    "published_parts": 3,
+    "published_parts": 4,
     "published_part_numbers": [
       1,
       2,
-      3
+      3,
+      4
     ],
-    "summary": "Части1–3 публичны. Часть4 назначена13.12 09:00, финальная часть5 —14.12 09:00 МСК. Финал проверен, серия ещё не закрыта до публичной доставки части5.",
-    "public_url": "https://www.youtube.com/shorts/CNTCCm4jO1o"
+    "summary": "Части 1–4 опубликованы. Финал — часть 5, план на 14.12. Серия пока не закрыта.",
+    "public_url": "https://www.youtube.com/shorts/DHVIhZE03TY"
   },
   "next": {
     "game": "Sitter",
@@ -21,34 +22,34 @@
     "approval": "editorial-autoselection",
     "status": "После Five Signals",
     "handoff": "Начать после канонического финала Five Signals.",
-    "reason": "Релиз 12.11 (T+24); детектив расследует смерть бабушки в меняющемся доме. Полное прохождение около 70–90 минут. Сильный RU, скромнее международный сигнал; конкуренция не измерена.",
+    "reason": "Релиз 12.11 (T+31). Детектив расследует смерть бабушки в меняющемся доме. Полный сюжет доступен; сильный RU, растущий зарубежный сигнал. Конкуренция не измерена.",
     "evidence": [
       {
-        "text": "Куплинов 24.11: 931 208 просмотров на 06.12.",
+        "text": "Куплинов 24.11: 999 413 просмотров на 13.12 (+68 205 за неделю). Финал серии вышел 25.11.",
         "url": "https://www.youtube.com/watch?v=l2h1NH8Jqks"
       },
       {
-        "text": "HGH Horror Games House 05.12: 5 260 просмотров на 06.12; полное прохождение 1:10:46.",
+        "text": "HGH Horror Games House 05.12: 10 892 просмотра на 13.12 (+5 632 за неделю), полное прохождение 1:10:46.",
         "url": "https://www.youtube.com/watch?v=yttx-UVWgsQ"
       },
       {
-        "text": "Setone Games 12.11: полный релиз с финалом истории.",
+        "text": "Setone Games 12.11: полный релиз с завершением истории Итана.",
         "url": "https://steamcommunity.com/app/3751490/allnews/"
       }
     ]
   },
   "reserve": [
     {
+      "game": "Whispers Of The Shadow",
+      "note": "Релиз 08.12; полное прохождение 09.12 — 11 461 просмотр, 1:13:56. https://www.youtube.com/watch?v=KPL6N5OM3uY"
+    },
+    {
+      "game": "Don't Fret",
+      "note": "Релиз 08.12; SuperHorrorBro — 200 977 просмотров, но кампания 8 часов и уже есть теория сюжета. https://www.youtube.com/watch?v=B5yWUDlWDbc"
+    },
+    {
       "game": "Last Inspection",
-      "note": "Куплинов 03.12: 642 982 просмотра на 06.12; несколько концовок, проверить полный канон."
-    },
-    {
-      "game": "SOMBRAS: negative frames",
-      "note": "Релиз 03.12; психологическая история фотографа, спрос и финал пока не проверены."
-    },
-    {
-      "game": "Cronos: Lazarus",
-      "note": "Сюжетное DLC 03.12; проверить длительность и спрос."
+      "note": "Куплинов 03.12: 642 982 просмотра на 06.12; свежие метрики и все концовки требуют проверки."
     }
   ],
   "closed": [
@@ -93,12 +94,10 @@
   "meta": {
     "data_type": "dated editorial snapshot",
     "public_info_only": true,
-    "source": "StopGame → PlayGround → IGM → Куплинов → SNG Games → YouTube RU/US, 06.12",
-    "youtube_market_snapshot": "В доступной части RU/US Gaming заметны GTA VI, Minecraft, Fortnite и киберспорт.",
-    "research_limitations": "Нет сопоставимых рядов 7/30 дней и полного аудита конкуренции.",
-    "no_channel_analytics": true,
-    "production_check": "13.12 07:00 МСК: свежая очередь прямого Metricool сверена за13–15.12 и текущую серию. Два ближайших будущих утра обеспечены MP4: часть4 —13.12 09:00, финальная часть5 —14.12 09:00. Оба providerPENDING; повторно скачанные видео совпали с проверенными мастерами по SHA256. Части1–3 PUBLISHED с publicUrl. Неизвестных отправок и дублей нет; новые посты не создавались. Следующая игра и полный фильм — после публичного финала Five Signals.",
-    "publication_provider": "direct Metricool"
+    "source": "StopGame → PlayGround → IGM → Куплинов → SNG Games → YouTube RU/US, 13.12",
+    "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
+    "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
+    "no_channel_analytics": true
   },
   "rotation": {
     "active_storylines": [
@@ -107,69 +106,18 @@
     "approved_next": "Sitter"
   },
   "next_daily_plan": {
-    "date": "2026-12-13",
-    "state": "scheduled",
+    "date": "2026-12-14",
+    "state": "provisional",
+    "reason": "Завершить начатый сюжет; публичный финал ещё не вышел.",
     "planned_count": 1,
     "slots": [
       {
         "target_time": "09:00",
         "game": "Five Signals",
-        "episode": "Часть4. Частота",
-        "metricool_id": 464760228,
-        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4216976148609650434"
+        "action": "continue",
+        "episode": "Часть 5. Последний звонок",
+        "reason": "Канонический финал текущей серии."
       }
     ]
-  },
-  "confirmed_queue": [
-    {
-      "episode": "episodes/five-signals-part4-20261213",
-      "game": "Five Signals",
-      "part": 4,
-      "title": "Сюжет Five Signals — Часть 4. Частота",
-      "status": "SCHEDULED",
-      "scheduled_at": "2026-12-13T09:00:00+03:00",
-      "metricool_id": 464760228,
-      "metricool_uuid": "4216976148609650434",
-      "media_url": "https://static.metricool.com/planner/202612/7805582-file-16117655523442252359.mp4",
-      "sha256": "9ab16f5a1c525ff7e3ca258fbbdd9b6c211597755a4a9b029b662949a5212f1d",
-      "run_id": 48917543308,
-      "duration_seconds": 105.833333,
-      "provider_status": "PENDING",
-      "verified_at": "2026-12-13T06:58:59.179502+03:00",
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4216976148609650434",
-      "media_sha256_verified": true
-    },
-    {
-      "episode": "episodes/five-signals-part5-20261214",
-      "game": "Five Signals",
-      "part": 5,
-      "title": "Сюжет Five Signals — Часть 5. Последний звонок",
-      "status": "SCHEDULED",
-      "scheduled_at": "2026-12-14T09:00:00+03:00",
-      "metricool_id": 465808919,
-      "metricool_uuid": "-5261659007621578131",
-      "media_url": "https://static.metricool.com/planner/202612/7805582-file-7230931201640947535.mp4",
-      "sha256": "aeb044949c31427ecfd91f02ab7e8e6f91170a0bbcd60bb86d152467bbb77dc4",
-      "run_id": 49054517477,
-      "duration_seconds": 90.833333,
-      "provider_status": "PENDING",
-      "verified_at": "2026-12-13T06:58:59.717065+03:00",
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-5261659007621578131",
-      "media_sha256_verified": true
-    }
-  ],
-  "prepared_queue": [],
-  "full_film_queue": [],
-  "production_updated_at": "2026-12-13T06:59:28.155636+03:00",
-  "production_blockers": [],
-  "published_full_films": [
-    {
-      "game": "Leviathan: Rhino",
-      "status": "PUBLISHED",
-      "public_url": "https://www.youtube.com/watch?v=0FXvu6yJ8ws",
-      "metricool_id": 463321507,
-      "sha256": "cf2bc0c75eb51623583fa4eaeafa0e8e86fba2631a76ac94dce265c48c0f6d11",
-      "verified_at": "2026-12-12T05:06:45.196454+03:00"
-    }
-  ]
+  }
 }
