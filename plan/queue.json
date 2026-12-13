@@ -6,13 +6,14 @@
   "current": {
     "game": "Five Signals",
     "status": "published",
-    "published_parts": 2,
+    "published_parts": 3,
     "published_part_numbers": [
       1,
-      2
+      2,
+      3
     ],
-    "summary": "Части1 и2 публичны. Часть3 назначена12.12 09:00,часть4 —13.12 09:00 МСК. Серия продолжается.",
-    "public_url": "https://www.youtube.com/shorts/NQIhett70aQ"
+    "summary": "Части1–3 публичны. Часть4 назначена13.12 09:00, финальная часть5 —14.12 09:00 МСК. Финал проверен, серия ещё не закрыта до публичной доставки части5.",
+    "public_url": "https://www.youtube.com/shorts/CNTCCm4jO1o"
   },
   "next": {
     "game": "Sitter",
@@ -96,7 +97,7 @@
     "youtube_market_snapshot": "В доступной части RU/US Gaming заметны GTA VI, Minecraft, Fortnite и киберспорт.",
     "research_limitations": "Нет сопоставимых рядов 7/30 дней и полного аудита конкуренции.",
     "no_channel_analytics": true,
-    "production_check": "12.12 07:00 МСК: свежая очередь Metricool сверена за12–14.12. Два ближайших будущих утра обеспечены настоящими MP4: часть3 —12.12 09:00,часть4 —13.12 09:00. Оба providerPENDING;SHA256 скачанных видео совпал с проверенными мастерами. Дублей и новых отправок нет. Полный Leviathan уже публичен.",
+    "production_check": "13.12 05:00 МСК: свежая очередь прямого Metricool проверена за13–15.12 и текущую серию. Часть3 подтверждена PUBLISHED с publicUrl. Два ближайших будущих утра обеспечены MP4: часть4 —13.12 09:00, финальная часть5 —14.12 09:00. Оба providerPENDING; SHA256 скачанных видео совпал с проверенными мастерами. Сегодня создан один новый пост части5 после атомарной брони слота. Полный фильм Five Signals — только после публичного финала; следующая игра по Planner.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -121,24 +122,6 @@
   },
   "confirmed_queue": [
     {
-      "episode": "episodes/five-signals-part3-20261212",
-      "game": "Five Signals",
-      "part": 3,
-      "title": "Сюжет Five Signals — Часть 3. Машина в бассейне",
-      "status": "SCHEDULED",
-      "scheduled_at": "2026-12-12T09:00:00+03:00",
-      "metricool_id": 463404622,
-      "metricool_uuid": "-6742715622963986356",
-      "media_url": "https://static.metricool.com/planner/202612/7805582-file-16997861357976287421.mp4",
-      "sha256": "e1cb83fb6338cc56d6356d14470a93c1f93ab48db18c4ced8a647132e0a21417",
-      "run_id": 48711534859,
-      "duration_seconds": 59.25,
-      "provider_status": "PENDING",
-      "verified_at": "2026-12-12T07:00:57.825709+03:00",
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-6742715622963986356",
-      "media_sha256_verified": true
-    },
-    {
       "episode": "episodes/five-signals-part4-20261213",
       "game": "Five Signals",
       "part": 4,
@@ -152,14 +135,32 @@
       "run_id": 48917543308,
       "duration_seconds": 105.833333,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-12T07:00:57.862202+03:00",
+      "verified_at": "2026-12-13T04:57:33.036492+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4216976148609650434",
+      "media_sha256_verified": true
+    },
+    {
+      "episode": "episodes/five-signals-part5-20261214",
+      "game": "Five Signals",
+      "part": 5,
+      "title": "Сюжет Five Signals — Часть 5. Последний звонок",
+      "status": "SCHEDULED",
+      "scheduled_at": "2026-12-14T09:00:00+03:00",
+      "metricool_id": 465808919,
+      "metricool_uuid": "-5261659007621578131",
+      "media_url": "https://static.metricool.com/planner/202612/7805582-file-7230931201640947535.mp4",
+      "sha256": "aeb044949c31427ecfd91f02ab7e8e6f91170a0bbcd60bb86d152467bbb77dc4",
+      "run_id": 49054517477,
+      "duration_seconds": 90.833333,
+      "provider_status": "PENDING",
+      "verified_at": "2026-12-13T05:09:52.805832+03:00",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-5261659007621578131",
       "media_sha256_verified": true
     }
   ],
   "prepared_queue": [],
   "full_film_queue": [],
-  "production_updated_at": "2026-12-12T07:01:14.332610+03:00",
+  "production_updated_at": "2026-12-13T05:10:30.383183+03:00",
   "production_blockers": [],
   "published_full_films": [
     {
