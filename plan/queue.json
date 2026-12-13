@@ -97,7 +97,7 @@
     "youtube_market_snapshot": "В доступной части RU/US Gaming заметны GTA VI, Minecraft, Fortnite и киберспорт.",
     "research_limitations": "Нет сопоставимых рядов 7/30 дней и полного аудита конкуренции.",
     "no_channel_analytics": true,
-    "production_check": "13.12 05:00 МСК: свежая очередь прямого Metricool проверена за13–15.12 и текущую серию. Часть3 подтверждена PUBLISHED с publicUrl. Два ближайших будущих утра обеспечены MP4: часть4 —13.12 09:00, финальная часть5 —14.12 09:00. Оба providerPENDING; SHA256 скачанных видео совпал с проверенными мастерами. Сегодня создан один новый пост части5 после атомарной брони слота. Полный фильм Five Signals — только после публичного финала; следующая игра по Planner.",
+    "production_check": "13.12 07:00 МСК: свежая очередь прямого Metricool сверена за13–15.12 и текущую серию. Два ближайших будущих утра обеспечены MP4: часть4 —13.12 09:00, финальная часть5 —14.12 09:00. Оба providerPENDING; повторно скачанные видео совпали с проверенными мастерами по SHA256. Части1–3 PUBLISHED с publicUrl. Неизвестных отправок и дублей нет; новые посты не создавались. Следующая игра и полный фильм — после публичного финала Five Signals.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -135,7 +135,7 @@
       "run_id": 48917543308,
       "duration_seconds": 105.833333,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-13T04:57:33.036492+03:00",
+      "verified_at": "2026-12-13T06:58:59.179502+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4216976148609650434",
       "media_sha256_verified": true
     },
@@ -153,14 +153,14 @@
       "run_id": 49054517477,
       "duration_seconds": 90.833333,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-13T05:09:52.805832+03:00",
+      "verified_at": "2026-12-13T06:58:59.717065+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-5261659007621578131",
       "media_sha256_verified": true
     }
   ],
   "prepared_queue": [],
   "full_film_queue": [],
-  "production_updated_at": "2026-12-13T05:10:30.383183+03:00",
+  "production_updated_at": "2026-12-13T06:59:28.155636+03:00",
   "production_blockers": [],
   "published_full_films": [
     {
