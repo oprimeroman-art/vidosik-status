@@ -98,7 +98,7 @@
     "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
     "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
     "no_channel_analytics": true,
-    "production_check": "14.12: свежая очередь прямого Metricool проверена за14–16.12 и текущие серии. Часть4 Five Signals подтверждена PUBLISHED. Два ближайших будущих утра обеспечены MP4: финал Five Signals —14.12 09:00; Sitter1 —15.12 09:00. Оба providerPENDING. Скачанное видео Sitter совпало с проверенным мастером по SHA256. Новый пост создан один раз после prepare и атомарной брони. Публичный финал и полный фильм Five Signals ещё ожидаются.",
+    "production_check": "14.12 07:00 МСК: свежая очередь прямого Metricool сверена за14–16.12 и текущие серии. Два ближайших будущих утра обеспечены MP4: финал Five Signals —14.12 09:00, Sitter1 —15.12 09:00. Оба providerPENDING. Повторно скачанные видео совпали с проверенными мастерами по SHA256; точное время, заголовок, id/uuid и настройки подтверждены. Неизвестных отправок и дублей нет; новые посты не создавались. Полный фильм Five Signals ждёт публичного финала.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -136,7 +136,7 @@
       "run_id": 49054517477,
       "duration_seconds": 90.833333,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-14T05:00:49.936045+03:00",
+      "verified_at": "2026-12-14T07:02:33.229637+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-5261659007621578131",
       "media_sha256_verified": true
     },
@@ -154,7 +154,7 @@
       "run_id": 49196094592,
       "duration_seconds": 99.0,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-14T05:10:00.150703+03:00",
+      "verified_at": "2026-12-14T07:02:35.061467+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=5046437356356324906",
       "media_sha256_verified": true
     }
@@ -168,6 +168,6 @@
     "metricool_id": 466979195,
     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=5046437356356324906"
   },
-  "production_updated_at": "2026-12-14T05:10:30.440161+03:00",
+  "production_updated_at": "2026-12-14T07:03:02.324499+03:00",
   "production_blockers": []
 }
