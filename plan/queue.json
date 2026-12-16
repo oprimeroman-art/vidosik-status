@@ -97,7 +97,7 @@
     "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
     "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
     "no_channel_analytics": true,
-    "production_check": "16.12: свежая очередь прямого Metricool проверена за16–18.12 и текущие серии. Финал Five Signals и Sitter1 подтверждены PUBLISHED/publicUrl. Созданы по одному разу два Shorts Sitter:16.12 и17.12 09:00, плюс полный Five Signals16.12 18:00. Все три providerPENDING; точные настройки и SHA256 скачанных Metricool MP4 совпали с проверенными мастерами. Полный фильм — точные опубликованные части1–5, один старт/финал, без карточек и затемнений.",
+    "production_check": "16.12 07:00 МСК: свежая очередь прямого Metricool сверена за16–18.12 и текущие серии. Два ближайших будущих утра обеспечены MP4: Sitter2 —16.12 09:00, Sitter3 —17.12 09:00. Полный Five Signals —16.12 18:00. Все три providerPENDING; повторно скачанные видео совпали с мастерами по SHA256, точное время/id/uuid/настройки подтверждены. Неизвестных отправок нет; повторные отправки и новые рендеры не требуются.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -134,7 +134,7 @@
       "run_id": 49699203447,
       "duration_seconds": 62.916667,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-16T05:15:52.535037+03:00",
+      "verified_at": "2026-12-16T06:57:38.271141+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-6268273110967369143",
       "media_sha256_verified": true
     },
@@ -152,13 +152,13 @@
       "run_id": 49699607214,
       "duration_seconds": 60.541667,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-16T05:17:49.609687+03:00",
+      "verified_at": "2026-12-16T06:57:38.822311+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=6163202131685887350",
       "media_sha256_verified": true
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-12-16T05:19:51.253601+03:00",
+  "production_updated_at": "2026-12-16T06:58:07.034133+03:00",
   "production_blockers": [],
   "full_film_queue": [
     {
@@ -175,7 +175,7 @@
       "run_id": null,
       "duration_seconds": 366.166667,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-16T05:19:04.537683+03:00",
+      "verified_at": "2026-12-16T06:57:41.469886+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=2103380309352989575",
       "media_sha256_verified": true
     }
