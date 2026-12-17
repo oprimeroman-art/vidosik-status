@@ -98,7 +98,7 @@
     "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
     "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
     "no_channel_analytics": true,
-    "production_check": "17.12 05:13 МСК: прямая очередь Metricool сверена за текущую серию и17–19.12. Sitter2 и полный Five Signals подтверждены providerPUBLISHED/publicUrl. Два ближайших будущих утра17–18.12 обеспечены настоящими MP4: Sitter3 и новая Sitter4. Повторно скачанные видео совпали с мастерами по SHA256; точное время/id/uuid/настройки проверены. Отправка Sitter4 выполнена один раз после атомарной брони. Неизвестных отправок нет.",
+    "production_check": "17.12 07:04 МСК: свежие состояния32 выпусков/фильмов, реестр, слоты и прямая очередь Metricool за1–19.12 проверены. Sitter3 —17.12 09:00, Sitter4 —18.12 09:00; оба providerPENDING, id/uuid/время/настройки и повторно скачанные MP4 SHA256 подтверждены. Sitter2 и полный Five Signals имеют providerPUBLISHED/publicUrl. Неизвестных отправок нет. Новая отправка или повторный рендер не требуются.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -135,7 +135,7 @@
       "run_id": 49699607214,
       "duration_seconds": 60.541667,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-17T05:13:26.350342+03:00",
+      "verified_at": "2026-12-17T07:04:30.058731+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=6163202131685887350",
       "media_sha256_verified": true
     },
@@ -153,13 +153,13 @@
       "run_id": 49956886108,
       "duration_seconds": 76.625,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-17T05:13:27.064814+03:00",
+      "verified_at": "2026-12-17T07:04:30.350434+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=3318009391881080529",
       "media_sha256_verified": true
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-12-17T05:14:06.450848+03:00",
+  "production_updated_at": "2026-12-17T07:04:56.464387+03:00",
   "production_blockers": [],
   "full_film_queue": [],
   "published_full_films": [
