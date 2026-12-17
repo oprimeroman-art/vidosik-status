@@ -6,12 +6,13 @@
   "current": {
     "game": "Sitter",
     "status": "published",
-    "published_parts": 1,
+    "published_parts": 2,
     "published_part_numbers": [
-      1
+      1,
+      2
     ],
-    "summary": "Первая часть публична. Часть2 назначена16.12 09:00, часть3 —17.12 09:00 МСК. Серия продолжается.",
-    "public_url": "https://www.youtube.com/shorts/o0sjtpofBGQ"
+    "summary": "Части1–2 публичны. Часть3 назначена17.12 09:00, новая часть4 —18.12 09:00 МСК. Серия продолжается.",
+    "public_url": "https://www.youtube.com/shorts/wmaVZdlE-1U"
   },
   "next": {
     "game": "Sitter",
@@ -97,7 +98,7 @@
     "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
     "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
     "no_channel_analytics": true,
-    "production_check": "16.12 07:00 МСК: свежая очередь прямого Metricool сверена за16–18.12 и текущие серии. Два ближайших будущих утра обеспечены MP4: Sitter2 —16.12 09:00, Sitter3 —17.12 09:00. Полный Five Signals —16.12 18:00. Все три providerPENDING; повторно скачанные видео совпали с мастерами по SHA256, точное время/id/uuid/настройки подтверждены. Неизвестных отправок нет; повторные отправки и новые рендеры не требуются.",
+    "production_check": "17.12 05:13 МСК: прямая очередь Metricool сверена за текущую серию и17–19.12. Sitter2 и полный Five Signals подтверждены providerPUBLISHED/publicUrl. Два ближайших будущих утра17–18.12 обеспечены настоящими MP4: Sitter3 и новая Sitter4. Повторно скачанные видео совпали с мастерами по SHA256; точное время/id/uuid/настройки проверены. Отправка Sitter4 выполнена один раз после атомарной брони. Неизвестных отправок нет.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -106,38 +107,20 @@
     ]
   },
   "next_daily_plan": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "state": "scheduled",
     "planned_count": 1,
     "slots": [
       {
         "target_time": "09:00",
         "game": "Sitter",
-        "episode": "Часть2. Своя камера",
-        "metricool_id": 470479773,
-        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-6268273110967369143"
+        "episode": "Часть3. Выход к океану",
+        "metricool_id": 470481337,
+        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=6163202131685887350"
       }
     ]
   },
   "confirmed_queue": [
-    {
-      "episode": "episodes/sitter-part2-20261216",
-      "game": "Sitter",
-      "part": 2,
-      "title": "Сюжет Sitter — Часть 2. Своя камера",
-      "status": "SCHEDULED",
-      "scheduled_at": "2026-12-16T09:00:00+03:00",
-      "metricool_id": 470479773,
-      "metricool_uuid": "-6268273110967369143",
-      "media_url": "https://static.metricool.com/planner/202612/7805582-file-867328339696669051.mp4",
-      "sha256": "c76290e51c90252759269c14ec94f1e8d54662c4ed2b50249857128737505d16",
-      "run_id": 49699203447,
-      "duration_seconds": 62.916667,
-      "provider_status": "PENDING",
-      "verified_at": "2026-12-16T06:57:38.271141+03:00",
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-6268273110967369143",
-      "media_sha256_verified": true
-    },
     {
       "episode": "episodes/sitter-part3-20261217",
       "game": "Sitter",
@@ -152,32 +135,43 @@
       "run_id": 49699607214,
       "duration_seconds": 60.541667,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-16T06:57:38.822311+03:00",
+      "verified_at": "2026-12-17T05:13:26.350342+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=6163202131685887350",
+      "media_sha256_verified": true
+    },
+    {
+      "episode": "episodes/sitter-part4-20261218",
+      "game": "Sitter",
+      "part": 4,
+      "title": "Сюжет Sitter — Часть 4. Цена заботы",
+      "status": "SCHEDULED",
+      "scheduled_at": "2026-12-18T09:00:00+03:00",
+      "metricool_id": 472157680,
+      "metricool_uuid": "3318009391881080529",
+      "media_url": "https://static.metricool.com/planner/202612/7805582-file-7827702808757211517.mp4",
+      "sha256": "874bf97758466cce5034ebcb7ec3407d55b2e9e2f749cd6947c76e82a54f1585",
+      "run_id": 49956886108,
+      "duration_seconds": 76.625,
+      "provider_status": "PENDING",
+      "verified_at": "2026-12-17T05:13:27.064814+03:00",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=3318009391881080529",
       "media_sha256_verified": true
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-12-16T06:58:07.034133+03:00",
+  "production_updated_at": "2026-12-17T05:14:06.450848+03:00",
   "production_blockers": [],
-  "full_film_queue": [
+  "full_film_queue": [],
+  "published_full_films": [
     {
-      "episode": "full_films/five-signals-full-status.json",
       "game": "Five Signals",
-      "part": "full",
-      "title": "Five Signals — Полная история",
-      "status": "SCHEDULED",
-      "scheduled_at": "2026-12-16T18:00:00+03:00",
+      "status": "PUBLISHED",
+      "public_url": "https://www.youtube.com/watch?v=glb15l_Siz8",
       "metricool_id": 470482360,
       "metricool_uuid": "2103380309352989575",
-      "media_url": "https://static.metricool.com/planner/202612/7805582-file-2025235364918864871.mp4",
       "sha256": "22f9c4831f313237ff68320ba94c6850ed7fa69e31e6ba3e74edd9945ef1fd0a",
-      "run_id": null,
-      "duration_seconds": 366.166667,
-      "provider_status": "PENDING",
-      "verified_at": "2026-12-16T06:57:41.469886+03:00",
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=2103380309352989575",
-      "media_sha256_verified": true
+      "verification_provider": "direct Metricool",
+      "verified_at": "2026-12-17T05:14:06.450848+03:00"
     }
   ]
 }
