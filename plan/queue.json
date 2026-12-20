@@ -98,7 +98,7 @@
     "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
     "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
     "no_channel_analytics": true,
-    "production_check": "20.12 05:05 МСК: свежие состояния/реестр/слоты и прямая очередь Metricool за1–22.12 сверены. Части3–4 снова ERROR по квоте загрузок YouTube. Восстановлены те же UUID без создания дублей: часть3 —20.12 09:00, часть4 —21.12 09:00. readback и скачанные MP4 SHA256 подтверждены. Очередь PENDING; первопричина квоты и успешная доставка пока не подтверждены. Повторный рендер проверенных мастеров не выполнялся.",
+    "production_check": "20.12 06:58 МСК: свежие32 состояния, реестр, слоты и прямая очередь Metricool за1–22.12 сверены. Sitter3 —20.12 09:00, Sitter4 —21.12 09:00, оба providerPENDING. Повторно скачанные MP4 совпали с мастерами по SHA256; точное время/id/uuid/настройки проверены. Новых ошибок и неизвестных отправок нет. Квота, вызвавшая предыдущие отказы, остаётся нерешённым риском; успешная доставка YouTube не заявляется. Повторные отправки/рендеры не требуются.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -135,7 +135,7 @@
       "run_id": 49699607214,
       "duration_seconds": 60.541667,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-20T05:05:49.987102+03:00",
+      "verified_at": "2026-12-20T06:58:11.598232+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=6163202131685887350",
       "media_sha256_verified": true
     },
@@ -153,13 +153,13 @@
       "run_id": 49956886108,
       "duration_seconds": 76.625,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-20T05:05:50.133099+03:00",
+      "verified_at": "2026-12-20T06:58:13.286050+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=3318009391881080529",
       "media_sha256_verified": true
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-12-20T05:06:30.429361+03:00",
+  "production_updated_at": "2026-12-20T06:58:39.762673+03:00",
   "production_blockers": [
     {
       "scope": "delivery",
