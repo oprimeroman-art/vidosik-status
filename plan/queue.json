@@ -11,7 +11,7 @@
       1,
       2
     ],
-    "summary": "Части1–2 публичны. Часть3 не вышла17.12 из-за ошибки квоты YouTube в Metricool; существующий пост восстановлен на18.12 09:00. Часть4 перенесена на19.12 09:00 МСК, чтобы сохранить порядок.",
+    "summary": "Части1–2 публичны. Повторные попытки доставки частей3–4 через Metricool завершились ошибкой квоты YouTube. Существующие посты восстановлены на20.12 и21.12,09:00 МСК, статус PENDING. Причина квоты не устранена.",
     "public_url": "https://www.youtube.com/shorts/wmaVZdlE-1U"
   },
   "next": {
@@ -98,7 +98,7 @@
     "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
     "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
     "no_channel_analytics": true,
-    "production_check": "18.12 07:04 МСК: свежие32 состояния, реестр, слоты и прямая очередь Metricool за1–20.12 проверены. Восстановленная Sitter3 —18.12 09:00, Sitter4 —19.12 09:00. Оба providerPENDING, id/uuid/время/настройки и фактические скачанные MP4 подтверждены по SHA256. Новых ошибок и неизвестных отправок нет; повторные отправки и новые рендеры не требуются. Публикация YouTube пока не подтверждена.",
+    "production_check": "20.12 05:05 МСК: свежие состояния/реестр/слоты и прямая очередь Metricool за1–22.12 сверены. Части3–4 снова ERROR по квоте загрузок YouTube. Восстановлены те же UUID без создания дублей: часть3 —20.12 09:00, часть4 —21.12 09:00. readback и скачанные MP4 SHA256 подтверждены. Очередь PENDING; первопричина квоты и успешная доставка пока не подтверждены. Повторный рендер проверенных мастеров не выполнялся.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -107,7 +107,7 @@
     ]
   },
   "next_daily_plan": {
-    "date": "2026-12-18",
+    "date": "2026-12-20",
     "state": "scheduled",
     "planned_count": 1,
     "slots": [
@@ -115,7 +115,7 @@
         "target_time": "09:00",
         "game": "Sitter",
         "episode": "Часть3. Выход к океану",
-        "metricool_id": 473823951,
+        "metricool_id": 476543207,
         "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=6163202131685887350"
       }
     ]
@@ -127,15 +127,15 @@
       "part": 3,
       "title": "Сюжет Sitter — Часть 3. Выход к океану",
       "status": "SCHEDULED",
-      "scheduled_at": "2026-12-18T09:00:00+03:00",
-      "metricool_id": 473823951,
+      "scheduled_at": "2026-12-20T09:00:00+03:00",
+      "metricool_id": 476543207,
       "metricool_uuid": "6163202131685887350",
       "media_url": "https://static.metricool.com/planner/202612/7805582-file-4223190707439696470.mp4",
       "sha256": "5899c11f3c6ef2870a88e7bfd17b1faa7bd4154c9eaeef6dc3e685811a56e0bb",
       "run_id": 49699607214,
       "duration_seconds": 60.541667,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-18T07:04:21.868415+03:00",
+      "verified_at": "2026-12-20T05:05:49.987102+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=6163202131685887350",
       "media_sha256_verified": true
     },
@@ -145,22 +145,31 @@
       "part": 4,
       "title": "Сюжет Sitter — Часть 4. Цена заботы",
       "status": "SCHEDULED",
-      "scheduled_at": "2026-12-19T09:00:00+03:00",
-      "metricool_id": 473823677,
+      "scheduled_at": "2026-12-21T09:00:00+03:00",
+      "metricool_id": 476543396,
       "metricool_uuid": "3318009391881080529",
       "media_url": "https://static.metricool.com/planner/202612/7805582-file-7827702808757211517.mp4",
       "sha256": "874bf97758466cce5034ebcb7ec3407d55b2e9e2f749cd6947c76e82a54f1585",
       "run_id": 49956886108,
       "duration_seconds": 76.625,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-18T07:04:23.229903+03:00",
+      "verified_at": "2026-12-20T05:05:50.133099+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=3318009391881080529",
       "media_sha256_verified": true
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-12-18T07:04:48.477278+03:00",
-  "production_blockers": [],
+  "production_updated_at": "2026-12-20T05:06:30.429361+03:00",
+  "production_blockers": [
+    {
+      "scope": "delivery",
+      "code": "YOUTUBE_PROJECT_VIDEO_UPLOAD_QUOTA",
+      "status": "UNRESOLVED",
+      "message": "Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:352613795929'.",
+      "queue_status": "PENDING",
+      "blocks_source_production": false
+    }
+  ],
   "full_film_queue": [],
   "published_full_films": [
     {
@@ -176,14 +185,22 @@
   ],
   "delivery_incidents": [
     {
-      "episode": "Sitter 3",
-      "failed_date": "2026-12-17",
-      "provider": "Metricool → YouTube",
+      "part": 3,
+      "previous_id": 473823951,
+      "uuid": "6163202131685887350",
+      "failed_scheduled_at": "2026-12-18T09:00:00+03:00",
       "error": "Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:352613795929'.",
       "state": "RESCHEDULED_PENDING",
-      "recovered_for": "2026-12-18T09:00:00+03:00",
-      "metricool_uuid": "6163202131685887350",
-      "verified_at": "2026-12-18T05:07:43.186888+03:00"
+      "verified_at": "2026-12-20T05:06:30.429361+03:00"
+    },
+    {
+      "part": 4,
+      "previous_id": 473823677,
+      "uuid": "3318009391881080529",
+      "failed_scheduled_at": "2026-12-19T09:00:00+03:00",
+      "error": "Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:352613795929'.",
+      "state": "RESCHEDULED_PENDING",
+      "verified_at": "2026-12-20T05:06:30.429361+03:00"
     }
   ]
 }
