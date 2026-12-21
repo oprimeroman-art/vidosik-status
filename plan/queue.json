@@ -6,13 +6,14 @@
   "current": {
     "game": "Sitter",
     "status": "published",
-    "published_parts": 2,
+    "published_parts": 3,
     "published_part_numbers": [
       1,
-      2
+      2,
+      3
     ],
-    "summary": "Части1–2 публичны. Повторные попытки доставки частей3–4 через Metricool завершились ошибкой квоты YouTube. Существующие посты восстановлены на20.12 и21.12,09:00 МСК, статус PENDING. Причина квоты не устранена.",
-    "public_url": "https://www.youtube.com/shorts/wmaVZdlE-1U"
+    "summary": "Части1–3 публичны. Часть4 —21.12 09:00 МСК; новая финальная часть5 —22.12 09:00. Закрыть серию после подтверждения публичного финала.",
+    "public_url": "https://www.youtube.com/shorts/iKK1cugGyLw"
   },
   "next": {
     "game": "Sitter",
@@ -98,7 +99,7 @@
     "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
     "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
     "no_channel_analytics": true,
-    "production_check": "20.12 06:58 МСК: свежие32 состояния, реестр, слоты и прямая очередь Metricool за1–22.12 сверены. Sitter3 —20.12 09:00, Sitter4 —21.12 09:00, оба providerPENDING. Повторно скачанные MP4 совпали с мастерами по SHA256; точное время/id/uuid/настройки проверены. Новых ошибок и неизвестных отправок нет. Квота, вызвавшая предыдущие отказы, остаётся нерешённым риском; успешная доставка YouTube не заявляется. Повторные отправки/рендеры не требуются.",
+    "production_check": "21.12 05:07 МСК: свежие состояния/реестр/слоты и прямая очередь Metricool за1–23.12 сверены. Sitter3 подтверждена PUBLISHED: iKK1cugGyLw. Создана новая оригинальная финальная Sitter5 (86.67с), check_episode и полный decode пройдены. Два ближайших будущих утра21–22.12 имеют реальные MP4: Sitter4 и5, providerPENDING. Повторно скачанные видео совпали с мастерами по SHA256, id/uuid/время/настройки проверены. Отправка части5 один раз после атомарной брони. Неизвестных отправок нет.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -107,38 +108,20 @@
     ]
   },
   "next_daily_plan": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "state": "scheduled",
     "planned_count": 1,
     "slots": [
       {
         "target_time": "09:00",
         "game": "Sitter",
-        "episode": "Часть3. Выход к океану",
-        "metricool_id": 476543207,
-        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=6163202131685887350"
+        "episode": "Часть4. Цена заботы",
+        "metricool_id": 476543396,
+        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=3318009391881080529"
       }
     ]
   },
   "confirmed_queue": [
-    {
-      "episode": "episodes/sitter-part3-20261217",
-      "game": "Sitter",
-      "part": 3,
-      "title": "Сюжет Sitter — Часть 3. Выход к океану",
-      "status": "SCHEDULED",
-      "scheduled_at": "2026-12-20T09:00:00+03:00",
-      "metricool_id": 476543207,
-      "metricool_uuid": "6163202131685887350",
-      "media_url": "https://static.metricool.com/planner/202612/7805582-file-4223190707439696470.mp4",
-      "sha256": "5899c11f3c6ef2870a88e7bfd17b1faa7bd4154c9eaeef6dc3e685811a56e0bb",
-      "run_id": 49699607214,
-      "duration_seconds": 60.541667,
-      "provider_status": "PENDING",
-      "verified_at": "2026-12-20T06:58:11.598232+03:00",
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=6163202131685887350",
-      "media_sha256_verified": true
-    },
     {
       "episode": "episodes/sitter-part4-20261218",
       "game": "Sitter",
@@ -153,23 +136,32 @@
       "run_id": 49956886108,
       "duration_seconds": 76.625,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-20T06:58:13.286050+03:00",
+      "verified_at": "2026-12-21T05:07:13.653837+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=3318009391881080529",
+      "media_sha256_verified": true
+    },
+    {
+      "episode": "episodes/sitter-part5-20261222",
+      "game": "Sitter",
+      "part": 5,
+      "title": "Сюжет Sitter — Часть 5. Последнее признание",
+      "status": "SCHEDULED",
+      "scheduled_at": "2026-12-22T09:00:00+03:00",
+      "metricool_id": 477789499,
+      "metricool_uuid": "-6875995812305352971",
+      "media_url": "https://static.metricool.com/planner/202612/7805582-file-3117767422117702523.mp4",
+      "sha256": "944e39efa5808f23c8d01aa9b80137b6fcc42962af8f4c12833a9bdcb7c3566a",
+      "run_id": 50711570673,
+      "duration_seconds": 86.666667,
+      "provider_status": "PENDING",
+      "verified_at": "2026-12-21T05:07:14.740088+03:00",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-6875995812305352971",
       "media_sha256_verified": true
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-12-20T06:58:39.762673+03:00",
-  "production_blockers": [
-    {
-      "scope": "delivery",
-      "code": "YOUTUBE_PROJECT_VIDEO_UPLOAD_QUOTA",
-      "status": "UNRESOLVED",
-      "message": "Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:352613795929'.",
-      "queue_status": "PENDING",
-      "blocks_source_production": false
-    }
-  ],
+  "production_updated_at": "2026-12-21T05:07:51.958525+03:00",
+  "production_blockers": [],
   "full_film_queue": [],
   "published_full_films": [
     {
@@ -190,8 +182,9 @@
       "uuid": "6163202131685887350",
       "failed_scheduled_at": "2026-12-18T09:00:00+03:00",
       "error": "Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:352613795929'.",
-      "state": "RESCHEDULED_PENDING",
-      "verified_at": "2026-12-20T05:06:30.429361+03:00"
+      "state": "DELIVERED",
+      "verified_at": "2026-12-21T05:07:51.958525+03:00",
+      "public_url": "https://www.youtube.com/shorts/iKK1cugGyLw"
     },
     {
       "part": 4,
@@ -199,8 +192,9 @@
       "uuid": "3318009391881080529",
       "failed_scheduled_at": "2026-12-19T09:00:00+03:00",
       "error": "Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:352613795929'.",
-      "state": "RESCHEDULED_PENDING",
-      "verified_at": "2026-12-20T05:06:30.429361+03:00"
+      "state": "PENDING",
+      "verified_at": "2026-12-21T05:07:51.958525+03:00"
     }
-  ]
+  ],
+  "delivery_risk_note": "Sitter3 доставлена20.12 и подтверждена через providerPUBLISHED/publicUrl. Это не доказывает постоянное устранение прежней квоты; части4–5 пока PENDING."
 }
