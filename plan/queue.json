@@ -5,35 +5,32 @@
   "editorial_purpose": "Выбор следующей игры для полного сюжетного пересказа, не аналитика собственного канала",
   "current": {
     "game": "Sitter",
-    "status": "published",
-    "published_parts": 3,
+    "status": "completed",
+    "published_parts": 5,
     "published_part_numbers": [
       1,
       2,
-      3
+      3,
+      4,
+      5
     ],
-    "summary": "Части1–3 публичны. Часть4 —21.12 09:00 МСК; новая финальная часть5 —22.12 09:00. Закрыть серию после подтверждения публичного финала.",
-    "public_url": "https://www.youtube.com/shorts/iKK1cugGyLw"
+    "summary": "Серия Sitter1–5 завершена публичным финалом22.12; повторных частей не создавать.",
+    "public_url": "https://www.youtube.com/shorts/tX4WMxtohdk"
   },
   "next": {
-    "game": "Sitter",
+    "game": "Whispers Of The Shadow",
     "approved": true,
-    "approval": "editorial-autoselection",
-    "status": "Выбор реализован: Sitter стала текущей серией",
-    "handoff": "Начать после канонического финала Five Signals.",
-    "reason": "Релиз 12.11 (T+31). Детектив расследует смерть бабушки в меняющемся доме. Полный сюжет доступен; сильный RU, растущий зарубежный сигнал. Конкуренция не измерена.",
+    "approval": "editorial-autoselection-from-planner-reserve",
+    "status": "Производство частей1–2 начато после публичного финала Sitter",
+    "reason": "Первый кандидат существующего резерва Planner; проверены официальный сюжет и игровая запись с диалогами.",
     "evidence": [
       {
-        "text": "Куплинов 24.11: 999 413 просмотров на 13.12 (+68 205 за неделю). Финал серии вышел 25.11.",
-        "url": "https://www.youtube.com/watch?v=l2h1NH8Jqks"
+        "text": "Official game premise",
+        "url": "https://store.steampowered.com/app/3084700/"
       },
       {
-        "text": "HGH Horror Games House 05.12: 10 892 просмотра на 13.12 (+5 632 за неделю), полное прохождение 1:10:46.",
-        "url": "https://www.youtube.com/watch?v=yttx-UVWgsQ"
-      },
-      {
-        "text": "Setone Games 12.11: полный релиз с завершением истории Итана.",
-        "url": "https://steamcommunity.com/app/3751490/allnews/"
+        "text": "Actual opening dialogue checked through12:16",
+        "url": "https://www.youtube.com/watch?v=gr7r4FKaZJs"
       }
     ],
     "selection_consumed": true
@@ -59,7 +56,8 @@
     "Tenebris Somnia",
     "CH13: Rest Stop",
     "Leviathan: Rhino",
-    "Five Signals"
+    "Five Signals",
+    "Sitter"
   ],
   "owner_rules": {
     "no_approval_buttons": true,
@@ -121,46 +119,22 @@
       }
     ]
   },
-  "confirmed_queue": [
+  "confirmed_queue": [],
+  "prepared_queue": [
     {
-      "episode": "episodes/sitter-part4-20261218",
-      "game": "Sitter",
-      "part": 4,
-      "title": "Сюжет Sitter — Часть 4. Цена заботы",
-      "status": "SCHEDULED",
-      "scheduled_at": "2026-12-21T09:00:00+03:00",
-      "metricool_id": 476543396,
-      "metricool_uuid": "3318009391881080529",
-      "media_url": "https://static.metricool.com/planner/202612/7805582-file-7827702808757211517.mp4",
-      "sha256": "874bf97758466cce5034ebcb7ec3407d55b2e9e2f749cd6947c76e82a54f1585",
-      "run_id": 49956886108,
-      "duration_seconds": 76.625,
-      "provider_status": "PENDING",
-      "verified_at": "2026-12-21T05:07:13.653837+03:00",
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=3318009391881080529",
-      "media_sha256_verified": true
+      "game": "Whispers Of The Shadow",
+      "part": 1,
+      "status": "ASSETS_READY",
+      "episode": "episodes/whispers-of-the-shadow-part1-20261226"
     },
     {
-      "episode": "episodes/sitter-part5-20261222",
-      "game": "Sitter",
-      "part": 5,
-      "title": "Сюжет Sitter — Часть 5. Последнее признание",
-      "status": "SCHEDULED",
-      "scheduled_at": "2026-12-22T09:00:00+03:00",
-      "metricool_id": 477789499,
-      "metricool_uuid": "-6875995812305352971",
-      "media_url": "https://static.metricool.com/planner/202612/7805582-file-3117767422117702523.mp4",
-      "sha256": "944e39efa5808f23c8d01aa9b80137b6fcc42962af8f4c12833a9bdcb7c3566a",
-      "run_id": 50711570673,
-      "duration_seconds": 86.666667,
-      "provider_status": "PENDING",
-      "verified_at": "2026-12-21T05:07:14.740088+03:00",
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-6875995812305352971",
-      "media_sha256_verified": true
+      "game": "Whispers Of The Shadow",
+      "part": 2,
+      "status": "ASSETS_READY",
+      "episode": "episodes/whispers-of-the-shadow-part2-20261227"
     }
   ],
-  "prepared_queue": [],
-  "production_updated_at": "2026-12-21T05:07:51.958525+03:00",
+  "production_updated_at": "2026-12-26T05:09:34.842107+03:00",
   "production_blockers": [],
   "full_film_queue": [],
   "published_full_films": [
