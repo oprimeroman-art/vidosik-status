@@ -5,10 +5,15 @@
   "editorial_purpose": "Выбор следующей игры для полного сюжетного пересказа, не аналитика собственного канала",
   "current": {
     "game": "Whispers Of The Shadow",
-    "status": "scheduled",
-    "published_parts": 0,
-    "published_part_numbers": [],
-    "summary": "Новая серия из резерва Planner. Реальные видео: часть1 —26.12 09:00, часть2 —27.12 09:00 МСК. Проверены источники начала, серия продолжается."
+    "status": "in_progress",
+    "published_parts": 1,
+    "published_part_numbers": [
+      1
+    ],
+    "summary": "Часть1 публична. Проверенные MP4: часть2 —27.12 09:00, часть3 «Цена света» —28.12 09:00 МСК. Продолжение проверено визуально приблизительно до20:45 записи.",
+    "published_urls": [
+      "https://www.youtube.com/shorts/oxGJVTUDSgA"
+    ]
   },
   "next": {
     "game": "Whispers Of The Shadow",
@@ -86,7 +91,7 @@
     "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
     "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
     "no_channel_analytics": true,
-    "production_check": "26.12.2026 07:01 МСК: свежая прямая очередь Metricool проверена за 26–28 декабря и текущую серию. Shorts Whispers Of The Shadow 1–2 на 26/27 декабря09:00; полный Sitter26 декабря18:00. Все три provider PENDING; настройки и SHA256 скачанных MP4 подтверждены. Неизвестных отправок нет; повторных отправок0.",
+    "production_check": "27.12.2026 05:12 МСК: прямая очередь Metricool проверена за27–29 декабря и текущую серию. Whispers1 и полный Sitter подтверждены provider PUBLISHED/publicUrl. Новая часть3 поставлена28.12 09:00 единственной отправкой после атомарной брони. Два реальных MP4 на27/28 декабря; readback, настройки и SHA256 подтверждены. Новых отправок1, дублей0.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -95,38 +100,20 @@
     ]
   },
   "next_daily_plan": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "state": "scheduled",
     "planned_count": 1,
     "slots": [
       {
         "target_time": "09:00",
         "game": "Whispers Of The Shadow",
-        "episode": "Часть1. Оборванная связь",
-        "metricool_id": 486255759,
-        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=7278243188924829560"
+        "episode": "Часть2. Заперта внутри",
+        "metricool_id": 486258682,
+        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4295867469996835669"
       }
     ]
   },
   "confirmed_queue": [
-    {
-      "episode": "episodes/whispers-of-the-shadow-part1-20261226",
-      "game": "Whispers Of The Shadow",
-      "part": 1,
-      "title": "Сюжет Whispers Of The Shadow — Часть 1. Оборванная связь",
-      "status": "SCHEDULED",
-      "scheduled_at": "2026-12-26T09:00:00+03:00",
-      "metricool_id": 486255759,
-      "metricool_uuid": "7278243188924829560",
-      "media_url": "https://static.metricool.com/planner/202612/7805582-file-10189269648574373610.mp4",
-      "sha256": "8f910561057e47eab9f288f52d4a4f6790406cba9392c099268c50e63949f514",
-      "run_id": 51881759023,
-      "duration_seconds": 61.041667,
-      "provider_status": "PENDING",
-      "verified_at": "2026-12-26T07:01:13.578289+03:00",
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=7278243188924829560",
-      "media_sha256_verified": true
-    },
     {
       "episode": "episodes/whispers-of-the-shadow-part2-20261227",
       "game": "Whispers Of The Shadow",
@@ -141,34 +128,33 @@
       "run_id": 51882004276,
       "duration_seconds": 52.875,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-26T07:01:13.508402+03:00",
+      "verified_at": "2026-12-27T05:12:52.223678+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4295867469996835669",
+      "media_sha256_verified": true
+    },
+    {
+      "episode": "episodes/whispers-of-the-shadow-part3-20261228",
+      "game": "Whispers Of The Shadow",
+      "part": 3,
+      "title": "Сюжет Whispers Of The Shadow — Часть 3. Цена света",
+      "status": "SCHEDULED",
+      "scheduled_at": "2026-12-28T09:00:00+03:00",
+      "metricool_id": 487607508,
+      "metricool_uuid": "-3635845251397956142",
+      "media_url": "https://static.metricool.com/planner/202612/7805582-file-294981633986610177.mp4",
+      "sha256": "07f66dfcd5814e07334fff731c247a92b6e4ed396810de2f3ddb0b63adefc249",
+      "run_id": 52042428616,
+      "duration_seconds": 55.416667,
+      "provider_status": "PENDING",
+      "verified_at": "2026-12-27T05:12:50.891472+03:00",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-3635845251397956142",
       "media_sha256_verified": true
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-12-26T07:01:43.053200+03:00",
+  "production_updated_at": "2026-12-27T05:13:44.955766+03:00",
   "production_blockers": [],
-  "full_film_queue": [
-    {
-      "episode": "full_films/sitter-full-status.json",
-      "game": "Sitter",
-      "part": "full",
-      "title": "Sitter — Полная история",
-      "status": "SCHEDULED",
-      "scheduled_at": "2026-12-26T18:00:00+03:00",
-      "metricool_id": 486259085,
-      "metricool_uuid": "1563787755278909972",
-      "media_url": "https://static.metricool.com/planner/202612/7805582-file-6311849419485531151.mp4",
-      "sha256": "729cc289e5dcda1c7948fd1ef37cedac5f47a08ed4d6a7ecc07d4be59cfbc7cc",
-      "run_id": 51881936147,
-      "duration_seconds": 341.583333,
-      "provider_status": "PENDING",
-      "verified_at": "2026-12-26T07:01:14.107313+03:00",
-      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=1563787755278909972",
-      "media_sha256_verified": true
-    }
-  ],
+  "full_film_queue": [],
   "published_full_films": [
     {
       "game": "Five Signals",
@@ -179,6 +165,16 @@
       "sha256": "22f9c4831f313237ff68320ba94c6850ed7fa69e31e6ba3e74edd9945ef1fd0a",
       "verification_provider": "direct Metricool",
       "verified_at": "2026-12-17T05:14:06.450848+03:00"
+    },
+    {
+      "game": "Sitter",
+      "status": "PUBLISHED",
+      "public_url": "https://www.youtube.com/watch?v=mkGAPkWoTF0",
+      "metricool_id": 486259085,
+      "metricool_uuid": "1563787755278909972",
+      "sha256": "729cc289e5dcda1c7948fd1ef37cedac5f47a08ed4d6a7ecc07d4be59cfbc7cc",
+      "verification_provider": "direct Metricool",
+      "verified_at": "2026-12-27T04:58:59.444751+03:00"
     }
   ],
   "delivery_incidents": [
@@ -203,7 +199,7 @@
       "public_url": "https://www.youtube.com/shorts/JJQgEztLUPs"
     }
   ],
-  "delivery_risk_note": "Sitter1–5 подтверждены публично через Metricool. Будущие Whispers1–2 и полный Sitter пока PENDING; успешная доставка заранее не заявляется.",
+  "delivery_risk_note": "Whispers1 и полный Sitter действительно опубликованы. Части2–3 приняты Metricool со статусом PENDING; их будущая доставка ещё не является подтверждённой публикацией.",
   "completed_series": [
     {
       "game": "Sitter",
