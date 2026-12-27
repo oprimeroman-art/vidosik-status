@@ -91,7 +91,7 @@
     "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
     "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
     "no_channel_analytics": true,
-    "production_check": "27.12.2026 05:12 МСК: прямая очередь Metricool проверена за27–29 декабря и текущую серию. Whispers1 и полный Sitter подтверждены provider PUBLISHED/publicUrl. Новая часть3 поставлена28.12 09:00 единственной отправкой после атомарной брони. Два реальных MP4 на27/28 декабря; readback, настройки и SHA256 подтверждены. Новых отправок1, дублей0.",
+    "production_check": "27.12.2026 06:57 МСК: свежая прямая очередь Metricool за27–29 декабря и текущую серию сверена с37 состояниями,38 строками RELEASE_LEDGER и бронями слотов. Два реальных видеопоста Whispers2/3 на27/28 декабря09:00; provider PENDING, настройки и SHA256 скачанных MP4 подтверждены. Whispers1 и полный Sitter остаются PUBLISHED/publicUrl. Неизвестных и повторных отправок0.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -128,7 +128,7 @@
       "run_id": 51882004276,
       "duration_seconds": 52.875,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-27T05:12:52.223678+03:00",
+      "verified_at": "2026-12-27T06:57:16.927486+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4295867469996835669",
       "media_sha256_verified": true
     },
@@ -146,13 +146,13 @@
       "run_id": 52042428616,
       "duration_seconds": 55.416667,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-27T05:12:50.891472+03:00",
+      "verified_at": "2026-12-27T06:57:16.910042+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-3635845251397956142",
       "media_sha256_verified": true
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-12-27T05:13:44.955766+03:00",
+  "production_updated_at": "2026-12-27T06:57:50.472942+03:00",
   "production_blockers": [],
   "full_film_queue": [],
   "published_full_films": [
@@ -174,7 +174,7 @@
       "metricool_uuid": "1563787755278909972",
       "sha256": "729cc289e5dcda1c7948fd1ef37cedac5f47a08ed4d6a7ecc07d4be59cfbc7cc",
       "verification_provider": "direct Metricool",
-      "verified_at": "2026-12-27T04:58:59.444751+03:00"
+      "verified_at": "2026-12-27T06:57:17.124951+03:00"
     }
   ],
   "delivery_incidents": [
