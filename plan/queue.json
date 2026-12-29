@@ -93,7 +93,7 @@
     "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
     "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
     "no_channel_analytics": true,
-    "production_check": "29.12.2026: прямая очередь Metricool сверена за29–31 декабря и текущую серию. Whispers2 подтверждён PUBLISHED/publicUrl. Известный ошибочный Whispers3 восстановлен обновлением того же UUID на29.12 09:00, readback и SHA256 совпадают. Реальных будущих видеопостов1 из2. Часть4 сохранена BLOCKED/source_verification после bot-verification отказа источника; новых/повторных create0.",
+    "production_check": "29.12.2026 07:00 МСК: свежая прямая очередь Metricool за29–31 декабря и текущую серию сверена с38 состояниями,39 строками RELEASE_LEDGER и бронями. Whispers3 остаётся PENDING на29.12 09:00, UUID и SHA256 скачанного MP4 совпадают. Неизвестных и повторных отправок0. Для Whispers4 повторный обычный запрос источника вернул Sign in to confirm you’re not a bot; на30 декабря видео нет. Буфер1/2.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -130,7 +130,7 @@
       "run_id": 52042428616,
       "duration_seconds": 55.416667,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-29T05:06:19.265375+03:00",
+      "verified_at": "2026-12-29T06:59:51.393436+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-3635845251397956142",
       "media_sha256_verified": true,
       "recovery_from": "2026-12-28",
@@ -138,7 +138,7 @@
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-12-29T05:08:05.485117+03:00",
+  "production_updated_at": "2026-12-29T07:00:50.970049+03:00",
   "production_blockers": [
     {
       "episode": "episodes/whispers-of-the-shadow-part4-20261230",
@@ -148,7 +148,8 @@
       "stage": "source_verification",
       "error": "ERROR: [youtube] gr7r4FKaZJs: Sign in to confirm you’re not a bot.",
       "last_verified": "approximately20:45",
-      "checkpoint": "episodes/whispers-of-the-shadow-part4-20261230/production_state.json"
+      "checkpoint": "episodes/whispers-of-the-shadow-part4-20261230/production_state.json",
+      "checked_at": "2026-12-29T07:00:05.504218+03:00"
     }
   ],
   "full_film_queue": [],
