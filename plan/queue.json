@@ -5,13 +5,13 @@
   "editorial_purpose": "Выбор следующей игры для полного сюжетного пересказа, не аналитика собственного канала",
   "current": {
     "game": "Whispers Of The Shadow",
-    "status": "source_verification_blocked",
+    "status": "production_resumed_delivery_limited",
     "published_parts": 2,
     "published_part_numbers": [
       1,
       2
     ],
-    "summary": "Части1–2 публичны. Часть3 не вышла28.12 из-за лимита Metricool; существующий пост с тем же UUID восстановлен на29.12 09:00, MP4/SHA256 проверены, provider PENDING. На30.12 видео пока нет: часть4 остановлена на проверке источника после20:45.",
+    "summary": "Части1–2 публичны. Часть3 после двух ошибок лимита аккаунта восстановлена тем же UUID на01.01.2027 09:00; видео и SHA256 подтверждены. Источник части4 проверен, голос и новые иллюстрации сохранены; рендер продолжается. На30–31 декабря постов нет.",
     "published_urls": [
       "https://www.youtube.com/shorts/oxGJVTUDSgA",
       "https://www.youtube.com/shorts/dcuSf-KAz9M"
@@ -93,7 +93,7 @@
     "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
     "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
     "no_channel_analytics": true,
-    "production_check": "29.12.2026 07:00 МСК: свежая прямая очередь Metricool за29–31 декабря и текущую серию сверена с38 состояниями,39 строками RELEASE_LEDGER и бронями. Whispers3 остаётся PENDING на29.12 09:00, UUID и SHA256 скачанного MP4 совпадают. Неизвестных и повторных отправок0. Для Whispers4 повторный обычный запрос источника вернул Sign in to confirm you’re not a bot; на30 декабря видео нет. Буфер1/2.",
+    "production_check": "30.12.2026: актуальные38 состояний,39 записей RELEASE_LEDGER, брони и прямая очередь Metricool сверены. Неизвестных отправок нет. Доступ к источнику восстановлен обычным запросом; новая часть4 в производстве.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -122,36 +122,33 @@
       "part": 3,
       "title": "Сюжет Whispers Of The Shadow — Часть 3. Цена света",
       "status": "SCHEDULED",
-      "scheduled_at": "2026-12-29T09:00:00+03:00",
-      "metricool_id": 491263236,
+      "scheduled_at": "2027-01-01T09:00:00+03:00",
+      "metricool_id": 493328218,
       "metricool_uuid": "-3635845251397956142",
       "media_url": "https://static.metricool.com/planner/202612/7805582-file-294981633986610177.mp4",
       "sha256": "07f66dfcd5814e07334fff731c247a92b6e4ed396810de2f3ddb0b63adefc249",
       "run_id": 52042428616,
       "duration_seconds": 55.416667,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-29T06:59:51.393436+03:00",
+      "verified_at": "2026-12-30T05:16:36.028213+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-3635845251397956142",
-      "media_sha256_verified": true,
-      "recovery_from": "2026-12-28",
-      "previous_provider_error": "You have reached your Metricool account limit."
+      "media_sha256_verified": true
     }
   ],
-  "prepared_queue": [],
-  "production_updated_at": "2026-12-29T07:00:50.970049+03:00",
-  "production_blockers": [
+  "prepared_queue": [
     {
       "episode": "episodes/whispers-of-the-shadow-part4-20261230",
       "game": "Whispers Of The Shadow",
       "part": 4,
-      "target_date": "2026-12-30",
-      "stage": "source_verification",
-      "error": "ERROR: [youtube] gr7r4FKaZJs: Sign in to confirm you’re not a bot.",
-      "last_verified": "approximately20:45",
-      "checkpoint": "episodes/whispers-of-the-shadow-part4-20261230/production_state.json",
-      "checked_at": "2026-12-29T07:00:05.504218+03:00"
+      "status": "RENDERING",
+      "target_date": "2027-01-02",
+      "source_verified": true,
+      "voice_complete": true,
+      "artwork_complete": true
     }
   ],
+  "production_updated_at": "2026-12-30T05:18:51.370487+03:00",
+  "production_blockers": [],
   "full_film_queue": [],
   "published_full_films": [
     {
@@ -201,15 +198,17 @@
       "part": 3,
       "metricool_uuid": "-3635845251397956142",
       "failed_id": 487607508,
-      "current_id": 491263236,
+      "current_id": 493328218,
       "failed_scheduled_at": "2026-12-28T09:00:00+03:00",
       "error": "You have reached your Metricool account limit.",
-      "recovery_scheduled_at": "2026-12-29T09:00:00+03:00",
+      "recovery_scheduled_at": "2027-01-01T09:00:00+03:00",
       "status": "RECOVERY_PENDING",
-      "verified_at": "2026-12-29T05:06:19.265375+03:00"
+      "verified_at": "2026-12-30T05:16:36.028213+03:00",
+      "latest_failed_id": 491263236,
+      "latest_failed_scheduled_at": "2026-12-29T09:00:00+03:00"
     }
   ],
-  "delivery_risk_note": "Восстановленный пост принят как PENDING, это не подтверждает устранение лимита или публичную доставку. Причина лимита аккаунта не установлена точно: прямое подключение не показывает тариф и счётчик.30 декабря пока без видеопоста; новый сюжет не выдумывается при недоступном источнике.",
+  "delivery_risk_note": "Metricool дважды вернул You have reached your Metricool account limit. За декабрь подтверждено20 публикаций. Это совпадает с месячным пределом Free, но тариф и счётчик недоступны; причина остаётся обоснованным предположением. Очередь01–02 января не означает, что доставка или лимит уже исправлены.30–31 декабря без постов.",
   "completed_series": [
     {
       "game": "Sitter",
