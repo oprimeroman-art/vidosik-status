@@ -5,13 +5,13 @@
   "editorial_purpose": "Выбор следующей игры для полного сюжетного пересказа, не аналитика собственного канала",
   "current": {
     "game": "Whispers Of The Shadow",
-    "status": "production_resumed_delivery_limited",
+    "status": "scheduled_delivery_limited",
     "published_parts": 2,
     "published_part_numbers": [
       1,
       2
     ],
-    "summary": "Части1–2 публичны. Часть3 после двух ошибок лимита аккаунта восстановлена тем же UUID на01.01.2027 09:00; видео и SHA256 подтверждены. Источник части4 проверен, голос и новые иллюстрации сохранены; рендер продолжается. На30–31 декабря постов нет.",
+    "summary": "Части1–2 публичны. Часть3 восстановлена тем же UUID на01.01.2027 09:00; новая часть4 собрана и поставлена на02.01.2027 09:00. Оба реальных видеопоста PENDING, скачанные MP4/SHA256 совпали.30–31 декабря остаются без постов после повторного лимита аккаунта; устранение лимита не подтверждено.",
     "published_urls": [
       "https://www.youtube.com/shorts/oxGJVTUDSgA",
       "https://www.youtube.com/shorts/dcuSf-KAz9M"
@@ -21,7 +21,7 @@
     "game": "Whispers Of The Shadow",
     "approved": true,
     "approval": "editorial-autoselection-from-planner-reserve",
-    "status": "Производство частей1–2 начато после публичного финала Sitter",
+    "status": "Текущая серия продолжается: части1–2 публичны,3–4 стоят в очереди; финал не установлен",
     "reason": "Первый кандидат существующего резерва Planner; проверены официальный сюжет и игровая запись с диалогами.",
     "evidence": [
       {
@@ -93,7 +93,7 @@
     "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
     "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
     "no_channel_analytics": true,
-    "production_check": "30.12.2026: актуальные38 состояний,39 записей RELEASE_LEDGER, брони и прямая очередь Metricool сверены. Неизвестных отправок нет. Доступ к источнику восстановлен обычным запросом; новая часть4 в производстве.",
+    "production_check": "30.12.2026 05:22 МСК: свежие38 состояний,39 записей RELEASE_LEDGER, брони и прямая очередь Metricool сверены.2 видеопоста подтверждены на01–02 января. Для новой части4 scripts/check_episode.py и полное декодирование PASS. Неизвестных и дублирующих отправок0. Целевой буфер30–31 декабря не выполнен: лимит доставки остаётся неустранённым.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -102,7 +102,7 @@
     ]
   },
   "next_daily_plan": {
-    "date": "2026-12-29",
+    "date": "2027-01-01",
     "state": "scheduled",
     "planned_count": 1,
     "slots": [
@@ -110,7 +110,7 @@
         "target_time": "09:00",
         "game": "Whispers Of The Shadow",
         "episode": "Часть3. Цена света",
-        "metricool_id": 491263236,
+        "metricool_id": 493328218,
         "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-3635845251397956142"
       }
     ]
@@ -133,22 +133,46 @@
       "verified_at": "2026-12-30T05:16:36.028213+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-3635845251397956142",
       "media_sha256_verified": true
-    }
-  ],
-  "prepared_queue": [
+    },
     {
       "episode": "episodes/whispers-of-the-shadow-part4-20261230",
       "game": "Whispers Of The Shadow",
       "part": 4,
-      "status": "RENDERING",
-      "target_date": "2027-01-02",
-      "source_verified": true,
-      "voice_complete": true,
-      "artwork_complete": true
+      "title": "Сюжет Whispers Of The Shadow — Часть 4. Письмо о Генри",
+      "status": "SCHEDULED",
+      "scheduled_at": "2027-01-02T09:00:00+03:00",
+      "metricool_id": 493333677,
+      "metricool_uuid": "-7098434331078999206",
+      "media_url": "https://static.metricool.com/planner/202612/7805582-file-11606654088340564715.mp4",
+      "sha256": "0494e8771122f85ed3243bcdb2638bfb14be4c63db1072fe726059561acc3b9c",
+      "run_id": 52661689101,
+      "duration_seconds": 63.291667,
+      "provider_status": "PENDING",
+      "verified_at": "2026-12-30T05:22:18.656029+03:00",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-7098434331078999206",
+      "media_sha256_verified": true
     }
   ],
-  "production_updated_at": "2026-12-30T05:18:51.370487+03:00",
-  "production_blockers": [],
+  "prepared_queue": [],
+  "production_updated_at": "2026-12-30T05:23:07.383215+03:00",
+  "production_blockers": [
+    {
+      "stage": "delivery_account_limit",
+      "error": "You have reached your Metricool account limit.",
+      "observed_failed_dates": [
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "unfilled_dates": [
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "December_published_count": 20,
+      "plan_tier_verified": false,
+      "status": "UNRESOLVED",
+      "checked_at": "2026-12-30T05:23:07.383215+03:00"
+    }
+  ],
   "full_film_queue": [],
   "published_full_films": [
     {
