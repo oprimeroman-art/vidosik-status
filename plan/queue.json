@@ -93,7 +93,7 @@
     "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
     "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
     "no_channel_analytics": true,
-    "production_check": "30.12.2026 05:22 МСК: свежие38 состояний,39 записей RELEASE_LEDGER, брони и прямая очередь Metricool сверены.2 видеопоста подтверждены на01–02 января. Для новой части4 scripts/check_episode.py и полное декодирование PASS. Неизвестных и дублирующих отправок0. Целевой буфер30–31 декабря не выполнен: лимит доставки остаётся неустранённым.",
+    "production_check": "30.12.2026 07:00 МСК: заново прочитаны38 состояний,39 записей RELEASE_LEDGER и брони; свежая прямая очередь Metricool за01.12–03.01 сверена. Оба видеопоста на01–02 января PENDING, UUID/ID/настройки и SHA256 заново скачанных видео совпадают с каноническими мастерами. Дублей и неизвестных отправок нет. Новых отправок и повторных рендеров не выполнялось. На30–31 декабря видеопостов нет; прежний лимит аккаунта не подтверждён как устранённый.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -130,7 +130,7 @@
       "run_id": 52042428616,
       "duration_seconds": 55.416667,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-30T05:16:36.028213+03:00",
+      "verified_at": "2026-12-30T06:59:54.645202+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-3635845251397956142",
       "media_sha256_verified": true
     },
@@ -148,13 +148,13 @@
       "run_id": 52661689101,
       "duration_seconds": 63.291667,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-30T05:22:18.656029+03:00",
+      "verified_at": "2026-12-30T06:59:54.551105+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-7098434331078999206",
       "media_sha256_verified": true
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-12-30T05:23:07.383215+03:00",
+  "production_updated_at": "2026-12-30T07:00:48.612977+03:00",
   "production_blockers": [
     {
       "stage": "delivery_account_limit",
