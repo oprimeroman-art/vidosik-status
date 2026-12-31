@@ -93,7 +93,7 @@
     "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
     "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
     "no_channel_analytics": true,
-    "production_check": "31.12.2026: свежие39 состояний,39 записей RELEASE_LEDGER, брони и прямая очередь Metricool сверены. Создана новая часть5 по проверенному материалу28:29–36:28: подпись Мэри, тройка бубен с цифрой4 на обороте и дальнейший обыск. Голос утверждённый s2.1-pro-free,3 новые иллюстрации, исходный анимированный ведущий, русские субтитры. scripts/check_episode.py и полное декодирование PASS. Один новый видеопост принят и подтверждён скачиванием MP4/SHA256; в очереди01–03 января3 видео. Дублей и неизвестных отправок0.",
+    "production_check": "31.12.2026 07:00 МСК: заново прочитаны39 состояний,39 записей RELEASE_LEDGER и брони; свежая прямая очередь Metricool сверена за01.12–04.01. Три реальных видеопоста01–03 января PENDING, их ID/UUID/заголовки/время/настройки проверены, скачанные MP4/SHA256 совпали с мастерами. Дублей и неизвестных отправок нет. Повторных отправок и рендеров не выполнялось.31 декабря по-прежнему без поста после прежних ошибок лимита аккаунта.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -130,7 +130,7 @@
       "run_id": 52042428616,
       "duration_seconds": 55.416667,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-31T05:08:04.945612+03:00",
+      "verified_at": "2026-12-31T07:06:33.210143+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-3635845251397956142",
       "media_sha256_verified": true
     },
@@ -148,7 +148,7 @@
       "run_id": 52661689101,
       "duration_seconds": 63.291667,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-31T05:08:05.015116+03:00",
+      "verified_at": "2026-12-31T07:06:33.252541+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-7098434331078999206",
       "media_sha256_verified": true
     },
@@ -166,13 +166,13 @@
       "run_id": 52883838065,
       "duration_seconds": 55.875,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-31T05:11:31.862060+03:00",
+      "verified_at": "2026-12-31T07:06:33.209576+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4728374099107857905",
       "media_sha256_verified": true
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-12-31T05:12:28.524532+03:00",
+  "production_updated_at": "2026-12-31T07:07:43.920915+03:00",
   "production_blockers": [
     {
       "stage": "delivery_account_limit",
@@ -260,5 +260,5 @@
       "verified_at": "2026-12-26T05:16:14.793533+03:00"
     }
   ],
-  "source_continuation_note": "Для части6 нужен проверенный источник после36:28: имеющаяся запись обрывается во время исследования дома; финал по ней не установлен."
+  "source_continuation_note": "Для части6 найден новый источник-кандидат HGH Horror Games House, запись73:56; доступ к метаданным проверен. Новые сцены и точку перехода ещё нужно визуально сверить. Не считать название FullGame доказательством финала."
 }
