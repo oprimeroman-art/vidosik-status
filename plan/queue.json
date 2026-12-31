@@ -11,7 +11,7 @@
       1,
       2
     ],
-    "summary": "Части1–2 публичны. Часть3 восстановлена тем же UUID на01.01.2027 09:00; новая часть4 собрана и поставлена на02.01.2027 09:00. Оба реальных видеопоста PENDING, скачанные MP4/SHA256 совпали.30–31 декабря остаются без постов после повторного лимита аккаунта; устранение лимита не подтверждено.",
+    "summary": "Части1–2 публичны. В очереди настоящие видеопосты: часть3 на01.01.2027, часть4 на02.01.2027 и новая часть5 на03.01.2027, все09:00 МСК. Provider PENDING, скачанные MP4/SHA256 совпали с мастерами.31 декабря без поста; устранение прежнего лимита аккаунта пока не подтверждено.",
     "published_urls": [
       "https://www.youtube.com/shorts/oxGJVTUDSgA",
       "https://www.youtube.com/shorts/dcuSf-KAz9M"
@@ -21,7 +21,7 @@
     "game": "Whispers Of The Shadow",
     "approved": true,
     "approval": "editorial-autoselection-from-planner-reserve",
-    "status": "Текущая серия продолжается: части1–2 публичны,3–4 стоят в очереди; финал не установлен",
+    "status": "Текущая серия продолжается: части1–2 публичны,3–5 стоят в очереди; финал не установлен",
     "reason": "Первый кандидат существующего резерва Planner; проверены официальный сюжет и игровая запись с диалогами.",
     "evidence": [
       {
@@ -93,7 +93,7 @@
     "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
     "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
     "no_channel_analytics": true,
-    "production_check": "30.12.2026 07:00 МСК: заново прочитаны38 состояний,39 записей RELEASE_LEDGER и брони; свежая прямая очередь Metricool за01.12–03.01 сверена. Оба видеопоста на01–02 января PENDING, UUID/ID/настройки и SHA256 заново скачанных видео совпадают с каноническими мастерами. Дублей и неизвестных отправок нет. Новых отправок и повторных рендеров не выполнялось. На30–31 декабря видеопостов нет; прежний лимит аккаунта не подтверждён как устранённый.",
+    "production_check": "31.12.2026: свежие39 состояний,39 записей RELEASE_LEDGER, брони и прямая очередь Metricool сверены. Создана новая часть5 по проверенному материалу28:29–36:28: подпись Мэри, тройка бубен с цифрой4 на обороте и дальнейший обыск. Голос утверждённый s2.1-pro-free,3 новые иллюстрации, исходный анимированный ведущий, русские субтитры. scripts/check_episode.py и полное декодирование PASS. Один новый видеопост принят и подтверждён скачиванием MP4/SHA256; в очереди01–03 января3 видео. Дублей и неизвестных отправок0.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -130,7 +130,7 @@
       "run_id": 52042428616,
       "duration_seconds": 55.416667,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-30T06:59:54.645202+03:00",
+      "verified_at": "2026-12-31T05:08:04.945612+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-3635845251397956142",
       "media_sha256_verified": true
     },
@@ -148,13 +148,31 @@
       "run_id": 52661689101,
       "duration_seconds": 63.291667,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-30T06:59:54.551105+03:00",
+      "verified_at": "2026-12-31T05:08:05.015116+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-7098434331078999206",
+      "media_sha256_verified": true
+    },
+    {
+      "episode": "episodes/whispers-of-the-shadow-part5-20261231",
+      "game": "Whispers Of The Shadow",
+      "part": 5,
+      "title": "Сюжет Whispers Of The Shadow — Часть 5. Карта с секретом",
+      "status": "SCHEDULED",
+      "scheduled_at": "2027-01-03T09:00:00+03:00",
+      "metricool_id": 495379100,
+      "metricool_uuid": "4728374099107857905",
+      "media_url": "https://static.metricool.com/planner/202612/7805582-file-3269315315067632908.mp4",
+      "sha256": "59ca3f6108320d66fc0522b67cd36aa7f51976f93bd4088fd52de4c805b95eb0",
+      "run_id": 52883838065,
+      "duration_seconds": 55.875,
+      "provider_status": "PENDING",
+      "verified_at": "2026-12-31T05:11:31.862060+03:00",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4728374099107857905",
       "media_sha256_verified": true
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-12-30T07:00:48.612977+03:00",
+  "production_updated_at": "2026-12-31T05:12:28.524532+03:00",
   "production_blockers": [
     {
       "stage": "delivery_account_limit",
@@ -164,13 +182,13 @@
         "2026-12-29"
       ],
       "unfilled_dates": [
-        "2026-12-30",
         "2026-12-31"
       ],
       "December_published_count": 20,
       "plan_tier_verified": false,
       "status": "UNRESOLVED",
-      "checked_at": "2026-12-30T05:23:07.383215+03:00"
+      "checked_at": "2026-12-31T05:12:28.524532+03:00",
+      "evidence_source": "Fresh persisted error history; no new December submission in this shift."
     }
   ],
   "full_film_queue": [],
@@ -232,7 +250,7 @@
       "latest_failed_scheduled_at": "2026-12-29T09:00:00+03:00"
     }
   ],
-  "delivery_risk_note": "Metricool дважды вернул You have reached your Metricool account limit. За декабрь подтверждено20 публикаций. Это совпадает с месячным пределом Free, но тариф и счётчик недоступны; причина остаётся обоснованным предположением. Очередь01–02 января не означает, что доставка или лимит уже исправлены.30–31 декабря без постов.",
+  "delivery_risk_note": "За декабрь подтверждено20 публикаций.28и29 декабря Metricool вернул You have reached your Metricool account limit. Совпадение с месячным пределом Free остаётся предположением: тариф и счётчик недоступны.31 декабря без поста. Принятые видео01–03 января имеют статусPENDING; это не подтверждает устранение лимита или публичную доставку.",
   "completed_series": [
     {
       "game": "Sitter",
@@ -241,5 +259,6 @@
       "status": "PUBLISHED_COMPLETE",
       "verified_at": "2026-12-26T05:16:14.793533+03:00"
     }
-  ]
+  ],
+  "source_continuation_note": "Для части6 нужен проверенный источник после36:28: имеющаяся запись обрывается во время исследования дома; финал по ней не установлен."
 }
