@@ -93,7 +93,7 @@
     "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
     "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
     "no_channel_analytics": true,
-    "production_check": "01.01.2027: заново прочитаны39 состояний,39 записей RELEASE_LEDGER и брони; свежая прямая очередь Metricool сверена за01.12–05.01. Три реальных видеопоста01–03 января PENDING, их ID/UUID/настройки и SHA256 совпали с каноническими мастерами. Дублей и неизвестных отправок нет. Для части6 выполнены два обычных запроса независимых записей, оба вернули Sign in to confirm you’re not a bot. Сохранены точные ошибки и промежуточный checkpoint; новых отправок и рендеров нет.",
+    "production_check": "01.01.2027 07:00 МСК: свежие40 состояний,39 записей RELEASE_LEDGER и брони сверены с прямой очередью Metricool. Все3 видеопоста01–03 января PENDING, их ID/UUID/заголовки/время/настройки и SHA256 скачанных MP4 совпали с каноническими мастерами. Дублей и неизвестных отправок нет; повторных отправок и рендеров нет. Оба обычных запроса источников части6 снова вернули Sign in to confirm you’re not a bot. Состояние для продолжения обновлено.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -130,7 +130,7 @@
       "run_id": 52042428616,
       "duration_seconds": 55.416667,
       "provider_status": "PENDING",
-      "verified_at": "2027-01-01T05:00:36.267523+03:00",
+      "verified_at": "2027-01-01T06:59:19.983659+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-3635845251397956142",
       "media_sha256_verified": true
     },
@@ -148,7 +148,7 @@
       "run_id": 52661689101,
       "duration_seconds": 63.291667,
       "provider_status": "PENDING",
-      "verified_at": "2027-01-01T05:00:37.135597+03:00",
+      "verified_at": "2027-01-01T06:59:18.912835+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-7098434331078999206",
       "media_sha256_verified": true
     },
@@ -166,13 +166,13 @@
       "run_id": 52883838065,
       "duration_seconds": 55.875,
       "provider_status": "PENDING",
-      "verified_at": "2027-01-01T05:00:36.144217+03:00",
+      "verified_at": "2027-01-01T06:59:19.775355+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4728374099107857905",
       "media_sha256_verified": true
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2027-01-01T05:02:52.701734+03:00",
+  "production_updated_at": "2027-01-01T07:00:24.304441+03:00",
   "production_blockers": [
     {
       "episode": "episodes/whispers-of-the-shadow-part6-20270101",
@@ -184,7 +184,7 @@
       "alternative_error": "ERROR: [youtube] N9W6gj5DcfY: Sign in to confirm you’re not a bot.",
       "last_verified": "36:28 in original source; new playthrough timeline not aligned",
       "checkpoint": "episodes/whispers-of-the-shadow-part6-20270101/production_state.json",
-      "checked_at": "2027-01-01T05:01:56.883649+03:00"
+      "checked_at": "2027-01-01T07:00:24.304441+03:00"
     }
   ],
   "full_film_queue": [],
@@ -256,5 +256,5 @@
       "verified_at": "2026-12-26T05:16:14.793533+03:00"
     }
   ],
-  "source_continuation_note": "HGH Horror Games House KPL6N5OM3uY и альтернативная запись BiG LiVE N9W6gj5DcfY недоступны для проверки1января: подтверждение «не бот». Дальнейший сюжет не подтверждён; последняя проверенная граница —36:28 прежней записи. Проверку можно возобновить с сохранённого состояния части6."
+  "source_continuation_note": "Повторная обычная проверка1января: KPL6N5OM3uY и N9W6gj5DcfY всё ещё требуют подтверждения «не бот». Новые сцены после проверенной границы36:28 прежней записи не подтверждены; часть6 сохранена на этапе source_verification."
 }
