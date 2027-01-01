@@ -5,13 +5,13 @@
   "editorial_purpose": "Выбор следующей игры для полного сюжетного пересказа, не аналитика собственного канала",
   "current": {
     "game": "Whispers Of The Shadow",
-    "status": "scheduled_delivery_limited",
+    "status": "buffer_ready_source_blocked",
     "published_parts": 2,
     "published_part_numbers": [
       1,
       2
     ],
-    "summary": "Части1–2 публичны. В очереди настоящие видеопосты: часть3 на01.01.2027, часть4 на02.01.2027 и новая часть5 на03.01.2027, все09:00 МСК. Provider PENDING, скачанные MP4/SHA256 совпали с мастерами.31 декабря без поста; устранение прежнего лимита аккаунта пока не подтверждено.",
+    "summary": "Части1–2 публичны. На01–03 января2027 стоят3 настоящих видеопоста, все09:00 МСК, providerPENDING. ID/UUID/заголовки/настройки и SHA256 заново скачанных MP4 совпали с мастерами. Для части6 проверка продолжения остановлена: оба новых источника требуют подтверждения «не бот». Публикация сегодняшней части3 ещё не наступила.",
     "published_urls": [
       "https://www.youtube.com/shorts/oxGJVTUDSgA",
       "https://www.youtube.com/shorts/dcuSf-KAz9M"
@@ -93,7 +93,7 @@
     "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
     "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
     "no_channel_analytics": true,
-    "production_check": "31.12.2026 07:00 МСК: заново прочитаны39 состояний,39 записей RELEASE_LEDGER и брони; свежая прямая очередь Metricool сверена за01.12–04.01. Три реальных видеопоста01–03 января PENDING, их ID/UUID/заголовки/время/настройки проверены, скачанные MP4/SHA256 совпали с мастерами. Дублей и неизвестных отправок нет. Повторных отправок и рендеров не выполнялось.31 декабря по-прежнему без поста после прежних ошибок лимита аккаунта.",
+    "production_check": "01.01.2027: заново прочитаны39 состояний,39 записей RELEASE_LEDGER и брони; свежая прямая очередь Metricool сверена за01.12–05.01. Три реальных видеопоста01–03 января PENDING, их ID/UUID/настройки и SHA256 совпали с каноническими мастерами. Дублей и неизвестных отправок нет. Для части6 выполнены два обычных запроса независимых записей, оба вернули Sign in to confirm you’re not a bot. Сохранены точные ошибки и промежуточный checkpoint; новых отправок и рендеров нет.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -130,7 +130,7 @@
       "run_id": 52042428616,
       "duration_seconds": 55.416667,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-31T07:06:33.210143+03:00",
+      "verified_at": "2027-01-01T05:00:36.267523+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-3635845251397956142",
       "media_sha256_verified": true
     },
@@ -148,7 +148,7 @@
       "run_id": 52661689101,
       "duration_seconds": 63.291667,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-31T07:06:33.252541+03:00",
+      "verified_at": "2027-01-01T05:00:37.135597+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-7098434331078999206",
       "media_sha256_verified": true
     },
@@ -166,29 +166,25 @@
       "run_id": 52883838065,
       "duration_seconds": 55.875,
       "provider_status": "PENDING",
-      "verified_at": "2026-12-31T07:06:33.209576+03:00",
+      "verified_at": "2027-01-01T05:00:36.144217+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4728374099107857905",
       "media_sha256_verified": true
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2026-12-31T07:07:43.920915+03:00",
+  "production_updated_at": "2027-01-01T05:02:52.701734+03:00",
   "production_blockers": [
     {
-      "stage": "delivery_account_limit",
-      "error": "You have reached your Metricool account limit.",
-      "observed_failed_dates": [
-        "2026-12-28",
-        "2026-12-29"
-      ],
-      "unfilled_dates": [
-        "2026-12-31"
-      ],
-      "December_published_count": 20,
-      "plan_tier_verified": false,
-      "status": "UNRESOLVED",
-      "checked_at": "2026-12-31T05:12:28.524532+03:00",
-      "evidence_source": "Fresh persisted error history; no new December submission in this shift."
+      "episode": "episodes/whispers-of-the-shadow-part6-20270101",
+      "game": "Whispers Of The Shadow",
+      "part": 6,
+      "target_date": "2027-01-04",
+      "stage": "source_verification",
+      "error": "ERROR: [youtube] KPL6N5OM3uY: Sign in to confirm you’re not a bot.",
+      "alternative_error": "ERROR: [youtube] N9W6gj5DcfY: Sign in to confirm you’re not a bot.",
+      "last_verified": "36:28 in original source; new playthrough timeline not aligned",
+      "checkpoint": "episodes/whispers-of-the-shadow-part6-20270101/production_state.json",
+      "checked_at": "2027-01-01T05:01:56.883649+03:00"
     }
   ],
   "full_film_queue": [],
@@ -250,7 +246,7 @@
       "latest_failed_scheduled_at": "2026-12-29T09:00:00+03:00"
     }
   ],
-  "delivery_risk_note": "За декабрь подтверждено20 публикаций.28и29 декабря Metricool вернул You have reached your Metricool account limit. Совпадение с месячным пределом Free остаётся предположением: тариф и счётчик недоступны.31 декабря без поста. Принятые видео01–03 января имеют статусPENDING; это не подтверждает устранение лимита или публичную доставку.",
+  "delivery_risk_note": "До09:00 1января текущий providerPENDING означает только принятую очередь. Доставка и устранение исторического декабрьского лимита аккаунта пока не подтверждены.28и29декабря Metricool возвращал You have reached your Metricool account limit.; это сохранено как история, а не новая ошибка1января.",
   "completed_series": [
     {
       "game": "Sitter",
@@ -260,5 +256,5 @@
       "verified_at": "2026-12-26T05:16:14.793533+03:00"
     }
   ],
-  "source_continuation_note": "Для части6 найден новый источник-кандидат HGH Horror Games House, запись73:56; доступ к метаданным проверен. Новые сцены и точку перехода ещё нужно визуально сверить. Не считать название FullGame доказательством финала."
+  "source_continuation_note": "HGH Horror Games House KPL6N5OM3uY и альтернативная запись BiG LiVE N9W6gj5DcfY недоступны для проверки1января: подтверждение «не бот». Дальнейший сюжет не подтверждён; последняя проверенная граница —36:28 прежней записи. Проверку можно возобновить с сохранённого состояния части6."
 }
