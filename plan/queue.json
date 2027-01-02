@@ -11,7 +11,7 @@
       1,
       2
     ],
-    "summary": "Часть3 не вышла1января из-за суточной квоты загрузокYouTube. Существующий пост восстановлен на2января11:15МСК после расчётного сброса квоты. Части4и5 перенесены теми жеUUID на3и4января09:00, порядок3→4→5сохранён. ВсеPENDING, скачанныеMP4/SHA256проверены; публичная доставка ещё не подтверждена.",
+    "summary": "Часть 3 не вышла 1 января: суточная квота загрузок YouTube. Существующий пост восстановлен на 2 января 11:15 МСК; части 4 и 5 сохранены теми же UUID на 3 и 4 января 09:00. Новая часть 6 собрана, проверена и добавлена на 5 января 09:00. Все четыре видеопоста PENDING; ID/UUID, настройки и SHA256 скачанных MP4 подтверждены. Публичная доставка ещё не подтверждена.",
     "published_urls": [
       "https://www.youtube.com/shorts/oxGJVTUDSgA",
       "https://www.youtube.com/shorts/dcuSf-KAz9M"
@@ -93,7 +93,7 @@
     "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
     "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
     "no_channel_analytics": true,
-    "production_check": "01.01.2027 07:00 МСК: свежие40 состояний,39 записей RELEASE_LEDGER и брони сверены с прямой очередью Metricool. Все3 видеопоста01–03 января PENDING, их ID/UUID/заголовки/время/настройки и SHA256 скачанных MP4 совпали с каноническими мастерами. Дублей и неизвестных отправок нет; повторных отправок и рендеров нет. Оба обычных запроса источников части6 снова вернули Sign in to confirm you’re not a bot. Состояние для продолжения обновлено.",
+    "production_check": "02.01.2027: свежие 40 состояний, 39 записей RELEASE_LEDGER и слоты сверены с прямым Metricool. Дублей и неизвестных отправок нет. Новая часть 6: 60с, H264/AAC720x1280,24fps, check_episode.py прошёл; голос s2.1-pro-free, 3 новые иллюстрации и исходный анимированный ведущий. Очередь 2–5 января реальная, видео скачаны и SHA256 совпали.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -169,24 +169,29 @@
       "verified_at": "2027-01-02T05:01:38.163062+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4728374099107857905",
       "media_sha256_verified": true
-    }
-  ],
-  "prepared_queue": [],
-  "production_updated_at": "2027-01-02T05:03:51.023303+03:00",
-  "production_blockers": [
+    },
     {
       "episode": "episodes/whispers-of-the-shadow-part6-20270101",
       "game": "Whispers Of The Shadow",
       "part": 6,
-      "target_date": "2027-01-04",
-      "stage": "source_verification",
-      "error": "ERROR: [youtube] KPL6N5OM3uY: Sign in to confirm you’re not a bot.",
-      "alternative_error": "ERROR: [youtube] N9W6gj5DcfY: Sign in to confirm you’re not a bot.",
-      "last_verified": "36:28 in original source; new playthrough timeline not aligned",
-      "checkpoint": "episodes/whispers-of-the-shadow-part6-20270101/production_state.json",
-      "checked_at": "2027-01-01T07:00:24.304441+03:00"
+      "title": "Сюжет Whispers Of The Shadow — Часть 6. Проклятие рода",
+      "status": "SCHEDULED",
+      "scheduled_at": "2027-01-05T09:00:00+03:00",
+      "metricool_id": 498749073,
+      "metricool_uuid": "-4758429367830427007",
+      "media_url": "https://static.metricool.com/planner/202701/7805582-file-4878370573126379142.mp4",
+      "sha256": "44a01d0c1274ca1cf28306e7e3db35a5a792801e3705a4d002546b4f03ac99ab",
+      "run_id": 53233957111,
+      "duration_seconds": 60.0,
+      "provider_status": "PENDING",
+      "verified_at": "2027-01-02T05:14:04.946920+03:00",
+      "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-4758429367830427007",
+      "media_sha256_verified": true
     }
   ],
+  "prepared_queue": [],
+  "production_updated_at": "2027-01-02T05:14:41.655493+03:00",
+  "production_blockers": [],
   "full_film_queue": [],
   "published_full_films": [
     {
@@ -246,7 +251,7 @@
       "latest_failed_scheduled_at": "2027-01-01T09:00:00+03:00"
     }
   ],
-  "delivery_risk_note": "Фактическая ошибка1января: Video Uploads per day quota exceeded у проекта провайдера.2января11:15—однократное восстановление после расчётного сброса; последующие дни09:00. ПринятыйPENDINGне гарантирует устранение квоты или публикацию.",
+  "delivery_risk_note": "Суточная квота загрузок YouTube у проекта поставщика Metricool была исчерпана1января. Разовое восстановление части3 назначено2января11:15МСК после расчётного сброса. Успех доставки пока не подтверждён; последующие обычные выпуски09:00, существующие05:00/07:00производственные задания не изменены.",
   "completed_series": [
     {
       "game": "Sitter",
@@ -256,5 +261,5 @@
       "verified_at": "2026-12-26T05:16:14.793533+03:00"
     }
   ],
-  "source_continuation_note": "Повторная обычная проверка1января: KPL6N5OM3uY и N9W6gj5DcfY всё ещё требуют подтверждения «не бот». Новые сцены после проверенной границы36:28 прежней записи не подтверждены; часть6 сохранена на этапе source_verification."
+  "source_continuation_note": "2 января обычный доступ к двум источникам восстановился. Для части 6 проверена новая записка в HGH около29:59: Генри, Томас Синклер, кошмар и страх за Эллу. Проклятие обозначено как убеждение Генри из письма. Источники и визуальные доказательства сохранены. Перед частью7 проверить новые события после письма в этой записи; временные метки старого прохождения не переносить."
 }
