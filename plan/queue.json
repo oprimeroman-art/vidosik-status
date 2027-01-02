@@ -5,13 +5,13 @@
   "editorial_purpose": "Выбор следующей игры для полного сюжетного пересказа, не аналитика собственного канала",
   "current": {
     "game": "Whispers Of The Shadow",
-    "status": "buffer_ready_source_blocked",
+    "status": "recovery_scheduled",
     "published_parts": 2,
     "published_part_numbers": [
       1,
       2
     ],
-    "summary": "Части1–2 публичны. На01–03 января2027 стоят3 настоящих видеопоста, все09:00 МСК, providerPENDING. ID/UUID/заголовки/настройки и SHA256 заново скачанных MP4 совпали с мастерами. Для части6 проверка продолжения остановлена: оба новых источника требуют подтверждения «не бот». Публикация сегодняшней части3 ещё не наступила.",
+    "summary": "Часть3 не вышла1января из-за суточной квоты загрузокYouTube. Существующий пост восстановлен на2января11:15МСК после расчётного сброса квоты. Части4и5 перенесены теми жеUUID на3и4января09:00, порядок3→4→5сохранён. ВсеPENDING, скачанныеMP4/SHA256проверены; публичная доставка ещё не подтверждена.",
     "published_urls": [
       "https://www.youtube.com/shorts/oxGJVTUDSgA",
       "https://www.youtube.com/shorts/dcuSf-KAz9M"
@@ -102,15 +102,15 @@
     ]
   },
   "next_daily_plan": {
-    "date": "2027-01-01",
-    "state": "scheduled",
+    "date": "2027-01-02",
+    "state": "recovery_scheduled",
     "planned_count": 1,
     "slots": [
       {
-        "target_time": "09:00",
+        "target_time": "11:15",
         "game": "Whispers Of The Shadow",
         "episode": "Часть3. Цена света",
-        "metricool_id": 493328218,
+        "metricool_id": 498735325,
         "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-3635845251397956142"
       }
     ]
@@ -122,15 +122,15 @@
       "part": 3,
       "title": "Сюжет Whispers Of The Shadow — Часть 3. Цена света",
       "status": "SCHEDULED",
-      "scheduled_at": "2027-01-01T09:00:00+03:00",
-      "metricool_id": 493328218,
+      "scheduled_at": "2027-01-02T11:15:00+03:00",
+      "metricool_id": 498735325,
       "metricool_uuid": "-3635845251397956142",
       "media_url": "https://static.metricool.com/planner/202612/7805582-file-294981633986610177.mp4",
       "sha256": "07f66dfcd5814e07334fff731c247a92b6e4ed396810de2f3ddb0b63adefc249",
       "run_id": 52042428616,
       "duration_seconds": 55.416667,
       "provider_status": "PENDING",
-      "verified_at": "2027-01-01T06:59:19.983659+03:00",
+      "verified_at": "2027-01-02T05:01:38.174159+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-3635845251397956142",
       "media_sha256_verified": true
     },
@@ -140,15 +140,15 @@
       "part": 4,
       "title": "Сюжет Whispers Of The Shadow — Часть 4. Письмо о Генри",
       "status": "SCHEDULED",
-      "scheduled_at": "2027-01-02T09:00:00+03:00",
-      "metricool_id": 493333677,
+      "scheduled_at": "2027-01-03T09:00:00+03:00",
+      "metricool_id": 498735112,
       "metricool_uuid": "-7098434331078999206",
       "media_url": "https://static.metricool.com/planner/202612/7805582-file-11606654088340564715.mp4",
       "sha256": "0494e8771122f85ed3243bcdb2638bfb14be4c63db1072fe726059561acc3b9c",
       "run_id": 52661689101,
       "duration_seconds": 63.291667,
       "provider_status": "PENDING",
-      "verified_at": "2027-01-01T06:59:18.912835+03:00",
+      "verified_at": "2027-01-02T05:01:38.171676+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-7098434331078999206",
       "media_sha256_verified": true
     },
@@ -158,21 +158,21 @@
       "part": 5,
       "title": "Сюжет Whispers Of The Shadow — Часть 5. Карта с секретом",
       "status": "SCHEDULED",
-      "scheduled_at": "2027-01-03T09:00:00+03:00",
-      "metricool_id": 495379100,
+      "scheduled_at": "2027-01-04T09:00:00+03:00",
+      "metricool_id": 498734929,
       "metricool_uuid": "4728374099107857905",
       "media_url": "https://static.metricool.com/planner/202612/7805582-file-3269315315067632908.mp4",
       "sha256": "59ca3f6108320d66fc0522b67cd36aa7f51976f93bd4088fd52de4c805b95eb0",
       "run_id": 52883838065,
       "duration_seconds": 55.875,
       "provider_status": "PENDING",
-      "verified_at": "2027-01-01T06:59:19.775355+03:00",
+      "verified_at": "2027-01-02T05:01:38.163062+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4728374099107857905",
       "media_sha256_verified": true
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2027-01-01T07:00:24.304441+03:00",
+  "production_updated_at": "2027-01-02T05:03:51.023303+03:00",
   "production_blockers": [
     {
       "episode": "episodes/whispers-of-the-shadow-part6-20270101",
@@ -236,17 +236,17 @@
       "part": 3,
       "metricool_uuid": "-3635845251397956142",
       "failed_id": 487607508,
-      "current_id": 493328218,
+      "current_id": 498735325,
       "failed_scheduled_at": "2026-12-28T09:00:00+03:00",
-      "error": "You have reached your Metricool account limit.",
-      "recovery_scheduled_at": "2027-01-01T09:00:00+03:00",
+      "error": "Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:352613795929'.",
+      "recovery_scheduled_at": "2027-01-02T11:15:00+03:00",
       "status": "RECOVERY_PENDING",
-      "verified_at": "2026-12-30T05:16:36.028213+03:00",
-      "latest_failed_id": 491263236,
-      "latest_failed_scheduled_at": "2026-12-29T09:00:00+03:00"
+      "verified_at": "2027-01-02T05:01:38.174159+03:00",
+      "latest_failed_id": 493328218,
+      "latest_failed_scheduled_at": "2027-01-01T09:00:00+03:00"
     }
   ],
-  "delivery_risk_note": "До09:00 1января текущий providerPENDING означает только принятую очередь. Доставка и устранение исторического декабрьского лимита аккаунта пока не подтверждены.28и29декабря Metricool возвращал You have reached your Metricool account limit.; это сохранено как история, а не новая ошибка1января.",
+  "delivery_risk_note": "Фактическая ошибка1января: Video Uploads per day quota exceeded у проекта провайдера.2января11:15—однократное восстановление после расчётного сброса; последующие дни09:00. ПринятыйPENDINGне гарантирует устранение квоты или публикацию.",
   "completed_series": [
     {
       "game": "Sitter",
