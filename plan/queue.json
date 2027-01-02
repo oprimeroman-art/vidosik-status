@@ -93,7 +93,7 @@
     "youtube_market_snapshot": "Первые страницы Gaming RU/US: 25/22 видео; GTA VI, Brawl Stars, Minecraft и другие форматы.",
     "research_limitations": "Нет полного ряда 30 дней и исчерпывающего аудита конкуренции; поиск кандидатов выборочный.",
     "no_channel_analytics": true,
-    "production_check": "02.01.2027: свежие 40 состояний, 39 записей RELEASE_LEDGER и слоты сверены с прямым Metricool. Дублей и неизвестных отправок нет. Новая часть 6: 60с, H264/AAC720x1280,24fps, check_episode.py прошёл; голос s2.1-pro-free, 3 новые иллюстрации и исходный анимированный ведущий. Очередь 2–5 января реальная, видео скачаны и SHA256 совпали.",
+    "production_check": "02.01.2027 07:00 МСК: заново прочитаны 34 состояния выпусков, 6 состояний фильмов, 39 записей RELEASE_LEDGER и слоты. Прямая очередь Metricool сверена за текущую серию и 2–5 января. Все четыре видеопоста PENDING; ID/UUID, время, заголовки, short/public/madeForKids=false, autoPublish=true/draft=false и SHA256 заново скачанных MP4 совпали. Дублей и неизвестных отправок нет. Буфер на3и4января09:00 заполнен; новых отправок, переносов и рендеров в этой проверке нет.",
     "publication_provider": "direct Metricool"
   },
   "rotation": {
@@ -130,7 +130,7 @@
       "run_id": 52042428616,
       "duration_seconds": 55.416667,
       "provider_status": "PENDING",
-      "verified_at": "2027-01-02T05:01:38.174159+03:00",
+      "verified_at": "2027-01-02T07:02:48.240085+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-3635845251397956142",
       "media_sha256_verified": true
     },
@@ -148,7 +148,7 @@
       "run_id": 52661689101,
       "duration_seconds": 63.291667,
       "provider_status": "PENDING",
-      "verified_at": "2027-01-02T05:01:38.171676+03:00",
+      "verified_at": "2027-01-02T07:02:48.289540+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-7098434331078999206",
       "media_sha256_verified": true
     },
@@ -166,7 +166,7 @@
       "run_id": 52883838065,
       "duration_seconds": 55.875,
       "provider_status": "PENDING",
-      "verified_at": "2027-01-02T05:01:38.163062+03:00",
+      "verified_at": "2027-01-02T07:02:48.244165+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=4728374099107857905",
       "media_sha256_verified": true
     },
@@ -184,13 +184,13 @@
       "run_id": 53233957111,
       "duration_seconds": 60.0,
       "provider_status": "PENDING",
-      "verified_at": "2027-01-02T05:14:04.946920+03:00",
+      "verified_at": "2027-01-02T07:02:48.261106+03:00",
       "planner_url": "https://app.metricool.com/planner/calendar?blogId=7805582&openWithPostUuid=-4758429367830427007",
       "media_sha256_verified": true
     }
   ],
   "prepared_queue": [],
-  "production_updated_at": "2027-01-02T05:14:41.655493+03:00",
+  "production_updated_at": "2027-01-02T07:03:35.241355+03:00",
   "production_blockers": [],
   "full_film_queue": [],
   "published_full_films": [
